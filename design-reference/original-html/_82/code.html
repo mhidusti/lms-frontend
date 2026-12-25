@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="fa" dir="rtl" class="overflow-x-hidden"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پیام‌ها — آکادمی نوین</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#263B50',
+        'jade': '#3F8878',
+        'jade-deep': '#2C6B5D',
+        'warm-white': '#F7F8F6',
+        'pale-green': '#E9EFED',
+        'matte-gold': '#D9A65A',
+        'text-primary': '#303A40',
+        'text-secondary': '#7A8589',
+        'border-subtle': '#E5E9E7',
+        'card-white': '#FFFFFF',
+        'jade-tint': '#E3F0EC',
+        'gold-tint': '#FAF2E4',
+        'light-primary': '#263B50',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#2C6B5D',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F8F6',
+        'light-on-surface': '#303A40',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#E9EFED',
+        'light-on-surface-variant': '#5A6569',
+        'light-outline': '#E5E9E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '26px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-white text-text-primary font-body min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- 2. Right Sidebar (APP Shell) -->
+  <aside class="w-64 shrink-0 bg-card-white border-l border-border-subtle flex flex-col justify-between min-h-[1024px] sticky top-0" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="p-gutter-lg flex flex-col gap-gutter-lg">
+      <a href="#" class="flex items-center gap-gutter-sm">
+        <span class="w-10 h-10 rounded bg-navy text-light-on-primary flex items-center justify-center"><span class="material-symbols-outlined text-[22px]">school</span></span>
+        <span class="font-title text-title-lg text-navy">آکادمی نوین</span>
+      </a>
+      <nav class="flex flex-col gap-1" aria-label="منوی پنل دانش‌پذیر">
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-pale-green hover:text-navy font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>داشبورد</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-pale-green hover:text-navy font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">menu_book</span><span>دوره‌ها</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-pale-green hover:text-navy font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">videocam</span><span>کلاس‌ها</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-pale-green hover:text-navy font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">assignment</span><span>تکالیف</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-pale-green hover:text-navy font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">quiz</span><span>آزمون‌ها</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-pale-green hover:text-navy font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">grade</span><span>نمرات</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-pale-green hover:text-navy font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">calendar_month</span><span>برنامه</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-pale-green hover:text-navy font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">fact_check</span><span>حضور و غیاب</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded bg-jade-tint text-jade-deep font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">chat</span><span>پیام‌ها</span></a>
+        <a href="#" class="flex items-center gap-gutter-sm px-3 py-2.5 rounded text-light-on-surface-variant hover:bg-pale-green hover:text-navy font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">settings</span><span>تنظیمات</span></a>
+      </nav>
+    </div>
+    <div class="p-gutter-lg border-t border-border-subtle">
+      <div class="bg-pale-green rounded-md p-gutter-md flex flex-col gap-1">
+        <span class="font-label text-label-md text-jade-deep">ترم پاییز ۱۴۰۵</span>
+        <span class="font-title text-title-md text-navy tabular-nums">هفته ۱۰ از ۱۶</span>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Column -->
+  <div class="flex-1 flex flex-col min-w-0">
+    <!-- 1. Top Header (APP Shell) -->
+    <header class="h-20 bg-card-white border-b border-border-subtle px-gutter-lg flex items-center justify-between gap-gutter-lg sticky top-0 z-30">
+      <nav aria-label="مسیر صفحه" class="flex items-center gap-2 font-label text-label-md text-light-on-surface-variant">
+        <span>پنل دانش‌پذیر</span>
+        <span class="material-symbols-outlined text-[16px]">chevron_left</span>
+        <span class="text-navy font-label text-label-lg">پیام‌ها</span>
+      </nav>
+      <div class="flex items-center gap-gutter-md">
+        <div class="relative w-72">
+          <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute right-3 top-1/2 -translate-y-1/2">search</span>
+          <input type="search" placeholder="جست‌وجو در پیام‌ها..." class="w-full pr-9 pl-3 py-2 rounded bg-warm-white border border-border-subtle font-body text-body-md">
+        </div>
+        <button type="button" aria-label="اعلان‌ها" class="relative w-10 h-10 rounded-full border border-border-subtle text-navy hover:bg-pale-green flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">notifications</span>
+          <span class="absolute -top-1 -left-1 w-5 h-5 rounded-full bg-matte-gold text-navy font-label text-label-sm flex items-center justify-center tabular-nums">۳</span>
+        </button>
+        <button type="button" aria-label="پیام‌ها" class="relative w-10 h-10 rounded-full border border-border-subtle text-navy hover:bg-pale-green flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">mail</span>
+          <span class="absolute -top-1 -left-1 w-5 h-5 rounded-full bg-jade-deep text-light-on-secondary font-label text-label-sm flex items-center justify-center tabular-nums">۲</span>
+        </button>
+        <div class="flex items-center gap-gutter-sm pr-gutter-sm border-r border-border-subtle">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4fq6q-z93-MI3iioJ4jaEv2KUSZl0Kb2LWlR-1DD4xTds5-tg1mg6WCCJkWx8DQDfnqIhes3IErar_wn_IlQuGUbILOyRdF9dUcdWfWv5x5RpY1X1hdabt9TMxp73hjPc1XB7CD2pc62_Hq_oeNa9UXR63N8wwfnDXkaPfRCTH5fQSVx29nEqJLmQ_WhRmuH9x2WcysRW3FIUUtn3AMO_PRCeQO7OMZzz9izkPi58U4jDTXSP" alt="پارسا کریمی" class="w-9 h-9 rounded-full object-cover">
+          <div class="flex flex-col">
+            <span class="font-label text-label-lg text-navy">پارسا کریمی</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant">دانش‌پذیر</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Content Area -->
+    <main class="flex-1 p-gutter-lg flex flex-col">
+      <div class="flex-1 bg-card-white border border-border-subtle rounded-lg grid grid-cols-12 overflow-hidden min-h-[700px]">
+
+        <!-- 3. Conversation List (3 cols) -->
+        <section class="col-span-3 border-l border-border-subtle flex flex-col">
+          <div class="p-gutter-md border-b border-border-subtle flex flex-col gap-gutter-sm">
+            <h1 class="font-title text-title-lg text-navy">گفتگوها</h1>
+            <div class="relative">
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant absolute right-3 top-1/2 -translate-y-1/2">search</span>
+              <input type="search" placeholder="جست‌وجو..." class="w-full pr-9 pl-3 py-1.5 rounded bg-warm-white border border-border-subtle font-body text-body-md">
+            </div>
+            <div class="grid grid-cols-2 gap-1 bg-warm-white p-1 rounded border border-border-subtle">
+              <button type="button" data-tab="all" class="msg-tab py-1 rounded bg-jade-deep text-light-on-secondary font-label text-label-md">همه (۲)</button>
+              <button type="button" data-tab="group" class="msg-tab py-1 rounded font-label text-label-md text-light-on-surface-variant">گروهی و خصوصی</button>
+            </div>
+          </div>
+
+          <div class="flex-1 divide-y divide-border-subtle overflow-y-auto">
+            <button type="button" class="w-full text-right p-gutter-md bg-jade-tint/60 flex items-start gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMoXUvukUs7JCVPauNW1zpyXAV7OxSKnmBRXV7AZD2EcVB77kVaNrXVySKzm9goxTwdIbNxCLezMhSK9F3jL8qxNey6kateP2Uf07JxRknUypi1cD1e_iWL0L8IMvXc40VfDnXuYpoVo8TOqkltccCtwNqFY0BDqfCXmsdrAyX9VsyMufimYr3vZ1UpwOooC3Ug0UrG9nSoPElgsqhhiTM4-aJa8KQWz2dA3lJPGbCmY4aHW0s" alt="دکتر سارا محمدی" class="w-10 h-10 rounded-full object-cover shrink-0">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-lg text-navy">دکتر سارا محمدی</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">۱۴:۲۰</span>
+                </div>
+                <div class="flex items-center justify-between mt-1">
+                  <span class="font-body text-body-md text-text-primary truncate">فایل راهنمای توکن‌ها را بررسی کنید.</span>
+                  <span class="w-5 h-5 rounded-full bg-jade-deep text-light-on-secondary font-label text-label-sm flex items-center justify-center tabular-nums shrink-0">۱</span>
+                </div>
+              </div>
+            </button>
+
+            <button type="button" class="w-full text-right p-gutter-md hover:bg-warm-white flex items-start gap-gutter-sm">
+              <span class="w-10 h-10 rounded-full bg-navy text-light-on-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">groups</span></span>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-lg text-navy">گروه طراحی سیستم</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">۱۲:۰۵</span>
+                </div>
+                <div class="flex items-center justify-between mt-1">
+                  <span class="font-body text-body-md text-light-on-surface-variant truncate">مهسا: سوال درباره حالت تاریک...</span>
+                  <span class="w-5 h-5 rounded-full bg-matte-gold text-navy font-label text-label-sm flex items-center justify-center tabular-nums shrink-0">۲</span>
+                </div>
+              </div>
+            </button>
+
+            <button type="button" class="w-full text-right p-gutter-md hover:bg-warm-white flex items-start gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWIjD9uMbZLF-3ziZ_Jv_MNtzHEp8YtyZHHIe8eGWxxIXMRtY-2m-O93VwHG-Br3DYcFOhuSJbmKw9ZesG0kzoVxAtu0mkUM4QDzmZ28Dgawa3IaBsnKGBTnoIbumiljna1wKwNf3fRfeHwL9Xk5ynOb9JYAtTnlqGWibyDxyOlmKyG4ySErBXj_Q_rUVOm_vqUch5Ddqnw2mWCcJLVsnBbVef-9Mzop1Rm81xI8-RVRA0RtqY2n8bol2C" alt="کیانوش راد" class="w-10 h-10 rounded-full object-cover shrink-0">
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-lg text-navy">کیانوش راد</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">دیروز</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant truncate mt-1">پاسخ تمرین ری‌اکت تایید شد.</p>
+              </div>
+            </button>
+
+            <button type="button" class="w-full text-right p-gutter-md hover:bg-warm-white flex items-start gap-gutter-sm">
+              <span class="w-10 h-10 rounded-full bg-pale-green text-navy flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-[20px]">support_agent</span></span>
+              <div class="flex-1 min-w-0">
+                <div class="flex items-center justify-between">
+                  <span class="font-label text-label-lg text-navy">پشتیبانی آموزشی</span>
+                  <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">۲۰ آذر</span>
+                </div>
+                <p class="font-body text-body-md text-light-on-surface-variant truncate mt-1">درخواست گواهی دوره ثبت شد.</p>
+              </div>
+            </button>
+          </div>
+        </section>
+
+        <!-- 4. Chat + 5. Composer (6 cols) -->
+        <section class="col-span-6 border-l border-border-subtle flex flex-col bg-warm-white">
+          <!-- Chat Header -->
+          <div class="bg-card-white border-b border-border-subtle px-gutter-lg py-3 flex items-center justify-between">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMoXUvukUs7JCVPauNW1zpyXAV7OxSKnmBRXV7AZD2EcVB77kVaNrXVySKzm9goxTwdIbNxCLezMhSK9F3jL8qxNey6kateP2Uf07JxRknUypi1cD1e_iWL0L8IMvXc40VfDnXuYpoVo8TOqkltccCtwNqFY0BDqfCXmsdrAyX9VsyMufimYr3vZ1UpwOooC3Ug0UrG9nSoPElgsqhhiTM4-aJa8KQWz2dA3lJPGbCmY4aHW0s" alt="دکتر سارا محمدی" class="w-10 h-10 rounded-full object-cover">
+              <div>
+                <h2 class="font-title text-title-md text-navy">دکتر سارا محمدی</h2>
+                <span class="font-label text-label-sm text-jade-deep">آنلاین • مدرس طراحی سیستم در فیگما</span>
+              </div>
+            </div>
+            <button type="button" aria-label="اطلاعات گفتگو" class="w-9 h-9 rounded border border-border-subtle text-navy hover:bg-pale-green flex items-center justify-center"><span class="material-symbols-outlined text-[18px]">info</span></button>
+          </div>
+
+          <!-- Messages Feed -->
+          <div id="chat-feed" class="flex-1 p-gutter-lg flex flex-col gap-gutter-md overflow-y-auto">
+            <div class="self-center px-3 py-1 rounded-full bg-pale-green font-label text-label-sm text-navy tabular-nums">امروز ۲۳ آذر ۱۴۰۵</div>
+
+            <!-- Incoming Message + File -->
+            <div class="self-start max-w-md flex flex-col gap-1.5">
+              <div class="bg-card-white border border-border-subtle rounded-lg p-gutter-md flex flex-col gap-2">
+                <p class="font-body text-body-md text-text-primary">سلام پارسا، فایل راهنمای توکن‌های رنگ برای تمرین سوم آماده شد. لطفاً قبل از کلاس امروز مرور کنید.</p>
+                <div class="bg-pale-green rounded p-2.5 flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="material-symbols-outlined text-[20px] text-jade-deep">description</span>
+                    <span class="font-label text-label-md text-navy">DesignTokens_v2.pdf</span>
+                  </div>
+                  <a href="#" class="font-label text-label-md text-jade-deep hover:underline">دریافت</a>
+                </div>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">۱۴:۱۸</span>
+            </div>
+
+            <!-- Incoming Image -->
+            <div class="self-start max-w-sm flex flex-col gap-1.5">
+              <div class="bg-card-white border border-border-subtle rounded-lg p-2 flex flex-col gap-2">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD_JWhHXsbKu5DOG5muT6CRUXGHxsHwazk1qt8fqg_6BRdP0KyxDZqLfhPEMNsXCECRXkk0cx9FqmtcDL6C5KMASy2Q4-n06cUNIzKyaUnDH0cptossWurIu-FKM5zLdUrapfDJiBdfiJQURci4-FvxdsYW6pKg57MSGKAnoJrIQ_0_ZxsiUMORgHeEpa4v3pZDzkFfRmdXJk_fEBFXTxQdtOTuOZkIoFOtYnF0vPZIUl0PcvkGWg" alt="نمونه ساختار گرید" class="w-full h-36 object-cover rounded">
+                <p class="font-body text-body-md text-text-primary px-1">این نمونه ساختار صفحه برای بخش کارنامه هم قابل استفاده است.</p>
+              </div>
+              <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">۱۴:۲۰</span>
+            </div>
+
+            <!-- Outgoing Message (with delete when allowed) -->
+            <div class="self-end max-w-md flex flex-col items-end gap-1.5">
+              <div class="bg-navy text-light-on-primary rounded-lg p-gutter-md flex flex-col gap-2">
+                <p class="font-body text-body-md">سلام استاد، فایل را دریافت کردم. تا ساعت ۱۶ تمرین را تکمیل و ارسال می‌کنم.</p>
+                <div class="flex items-center justify-end gap-2 text-pale-green font-label text-label-sm">
+                  <span class="tabular-nums">۱۴:۲۴</span>
+                  <button type="button" class="delete-msg hover:text-matte-gold flex items-center gap-0.5" title="حذف پیام">
+                    <span class="material-symbols-outlined text-[15px]">delete</span>
+                    <span>حذف</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. Composer with Attachment -->
+          <div class="bg-card-white border-t border-border-subtle p-gutter-md flex items-center gap-gutter-sm">
+            <button type="button" aria-label="پیوست فایل" class="w-10 h-10 rounded border border-border-subtle text-navy hover:bg-pale-green flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[20px]">attach_file</span>
+            </button>
+            <input id="msg-input" type="text" placeholder="پیام خود را بنویسید..." class="flex-1 min-w-0 rounded bg-warm-white border border-border-subtle px-3 py-2 font-body text-body-md">
+            <button type="button" id="send-msg" class="px-4 py-2 rounded bg-jade-deep text-light-on-secondary hover:bg-jade font-label text-label-lg flex items-center gap-1.5 shrink-0">
+              <span class="material-symbols-outlined text-[18px]">send</span>
+              <span>ارسال</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- 6. Info Panel: Members & Shared Files (3 cols) -->
+        <aside class="col-span-3 bg-card-white p-gutter-md flex flex-col gap-gutter-lg">
+          <div class="flex flex-col items-center text-center gap-2 pb-gutter-md border-b border-border-subtle">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMoXUvukUs7JCVPauNW1zpyXAV7OxSKnmBRXV7AZD2EcVB77kVaNrXVySKzm9goxTwdIbNxCLezMhSK9F3jL8qxNey6kateP2Uf07JxRknUypi1cD1e_iWL0L8IMvXc40VfDnXuYpoVo8TOqkltccCtwNqFY0BDqfCXmsdrAyX9VsyMufimYr3vZ1UpwOooC3Ug0UrG9nSoPElgsqhhiTM4-aJa8KQWz2dA3lJPGbCmY4aHW0s" alt="دکتر سارا محمدی" class="w-16 h-16 rounded-full object-cover">
+            <h3 class="font-title text-title-md text-navy">دکتر سارا محمدی</h3>
+            <span class="font-label text-label-md text-light-on-surface-variant">مدرس طراحی محصول</span>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h4 class="font-label text-label-lg text-navy">اعضای گفتگو (۲)</h4>
+            <div class="flex items-center justify-between p-2 rounded bg-warm-white">
+              <span class="font-label text-label-md text-navy">دکتر سارا محمدی</span>
+              <span class="px-2 py-0.5 rounded-full bg-jade-tint text-jade-deep font-label text-label-sm">مدرس</span>
+            </div>
+            <div class="flex items-center justify-between p-2 rounded bg-warm-white">
+              <span class="font-label text-label-md text-navy">پارسا کریمی (شما)</span>
+              <span class="px-2 py-0.5 rounded-full bg-pale-green text-navy font-label text-label-sm">دانش‌پذیر</span>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h4 class="font-label text-label-lg text-navy">فایل‌های اشتراکی</h4>
+            <a href="#" class="p-2.5 rounded bg-pale-green flex items-center justify-between hover:border-jade-deep border border-transparent">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="material-symbols-outlined text-[18px] text-jade-deep">picture_as_pdf</span>
+                <span class="font-label text-label-md text-navy truncate">DesignTokens_v2.pdf</span>
+              </div>
+              <span class="material-symbols-outlined text-[16px] text-navy">download</span>
+            </a>
+            <a href="#" class="p-2.5 rounded bg-warm-white border border-border-subtle flex items-center justify-between">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="material-symbols-outlined text-[18px] text-navy">image</span>
+                <span class="font-label text-label-md text-navy truncate">Grid_Spec.jpg</span>
+              </div>
+              <span class="material-symbols-outlined text-[16px] text-navy">download</span>
+            </a>
+          </div>
+        </aside>
+
+      </div>
+    </main>
+
+    <!-- 7. Slim Footer (APP Shell) -->
+    <footer class="bg-card-white border-t border-border-subtle px-gutter-lg py-4 flex items-center justify-between text-light-on-surface-variant">
+      <div class="flex items-center gap-gutter-lg font-label text-label-md">
+        <a href="#" class="hover:text-navy">پشتیبانی</a>
+        <a href="#" class="hover:text-navy">راهنما</a>
+        <a href="#" class="hover:text-navy">قوانین و مقررات</a>
+      </div>
+      <span class="font-label text-label-md tabular-nums">نسخه ۲.۴.۰</span>
+    </footer>
+  </div>
+
+  <script>
+    document.querySelectorAll('.delete-msg').forEach(btn => {
+      btn.addEventListener('click', () => {
+        btn.closest('.self-end').remove();
+      });
+    });
+    document.getElementById('send-msg').addEventListener('click', () => {
+      const inp = document.getElementById('msg-input');
+      if (!inp.value.trim()) return;
+      const div = document.createElement('div');
+      div.className = 'self-end max-w-md flex flex-col items-end gap-1.5';
+      div.innerHTML = `<div class="bg-navy text-light-on-primary rounded-lg p-gutter-md"><p class="font-body text-body-md">${inp.value}</p></div>`;
+      document.getElementById('chat-feed').appendChild(div);
+      inp.value = '';
+    });
+  </script>
+
+
+</body></html>

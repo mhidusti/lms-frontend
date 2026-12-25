@@ -1,2 +1,9 @@
-# lms-frontend
-Persian RTL online learning platform (LMS) frontend built with Next.js, TypeScript and Tailwind: live classes, courses, assignments, exams, and student, teacher and admin dashboards.
+# Novin Academy | آکادمی نوین
+
+نیازمند Node.js 20 یا بالاتر.
+
+```bash
+npm install
+npm run dev    # http://localhost:3000
+npm run build
+```

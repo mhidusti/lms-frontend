@@ -1,0 +1,264 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طراحی محصول و تجربه کاربری (موبایل) — آکادمی نوین</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#263B50',
+        'jade': '#3F8878',
+        'jade-deep': '#2C6B5D',
+        'warm-white': '#F7F8F6',
+        'pale-green': '#E9EFED',
+        'matte-gold': '#D9A65A',
+        'text-primary': '#303A40',
+        'text-secondary': '#7A8589',
+        'border-subtle': '#E5E9E7',
+        'card-white': '#FFFFFF',
+        'jade-tint': '#E3F0EC',
+        'gold-tint': '#FAF2E4',
+        'light-primary': '#263B50',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#2C6B5D',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F8F6',
+        'light-on-surface': '#303A40',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#E9EFED',
+        'light-on-surface-variant': '#5A6569',
+        'light-outline': '#E5E9E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '26px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-white text-text-primary font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- 1. PUBLIC SHELL (Mobile) -->
+  <div class="bg-jade-deep text-light-on-secondary py-2 px-gutter-md text-center">
+    <p data-design-text-token="label-md" class="font-label text-label-md">۲۰٪ تخفیف ثبت‌نام ترم زمستان ۱۴۰۵ تا ۲۵ آذر</p>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-card-white border-b border-border-subtle">
+    <div class="px-gutter-md h-16 flex items-center justify-between gap-gutter-sm">
+      <a href="#" class="flex items-center gap-gutter-sm">
+        <span class="w-9 h-9 rounded bg-navy text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">school</span>
+        </span>
+        <span data-design-text-token="title-md" class="font-title text-title-md text-navy">آکادمی نوین</span>
+      </a>
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" class="px-3 py-1.5 rounded bg-navy text-light-on-primary font-label text-label-md">ورود</button>
+        <button type="button" aria-label="منوی اصلی" class="w-9 h-9 rounded border border-border-subtle text-navy flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 2. Category Hero -->
+    <section class="bg-navy text-light-on-primary py-gutter-xl px-gutter-md flex flex-col gap-gutter-md">
+      <nav aria-label="مسیر صفحه" class="flex items-center gap-1.5 text-pale-green">
+        <a href="#" class="font-label text-label-md">خانه</a>
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+        <span class="font-label text-label-md text-matte-gold">طراحی محصول</span>
+      </nav>
+      <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-primary">طراحی محصول و تجربه کاربری</h1>
+      <p data-design-text-token="body-md" class="font-body text-body-md text-pale-green">از تفکر طراحی و پژوهش کاربر تا ساخت دیزاین‌سیستم‌های مقیاس‌پذیر.</p>
+      <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1.5 rounded bg-light-on-primary/10 border border-light-on-primary/20 font-label text-label-md tabular-nums">
+        ۲۸ دوره تخصصی • ۱۲ مدرس فعال
+      </div>
+    </section>
+
+    <!-- 3. Subcategory Tiles (Warm White, 2 cols) -->
+    <section class="bg-warm-white py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">زیرشاخه‌ها</h2>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <a href="#mobile-all-courses" class="bg-card-white rounded-md border border-border-subtle p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-[22px] text-jade-deep">design_services</span>
+          <h3 class="font-title text-title-md text-navy">رابط کاربری (UI)</h3>
+          <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۱۰ دوره</span>
+        </a>
+        <a href="#mobile-all-courses" class="bg-card-white rounded-md border border-border-subtle p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-[22px] text-jade-deep">person_search</span>
+          <h3 class="font-title text-title-md text-navy">پژوهش UX</h3>
+          <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۷ دوره</span>
+        </a>
+        <a href="#mobile-all-courses" class="bg-card-white rounded-md border border-border-subtle p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-[22px] text-jade-deep">widgets</span>
+          <h3 class="font-title text-title-md text-navy">دیزاین‌سیستم</h3>
+          <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۵ دوره</span>
+        </a>
+        <a href="#mobile-all-courses" class="bg-card-white rounded-md border border-border-subtle p-gutter-md flex flex-col gap-gutter-xs">
+          <span class="material-symbols-outlined text-[22px] text-jade-deep">animation</span>
+          <h3 class="font-title text-title-md text-navy">نمونه‌سازی</h3>
+          <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۶ دوره</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. Popular Courses (Pale Green) -->
+    <section class="bg-pale-green py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">دوره‌های پرطرفدار</h2>
+        <a href="#mobile-all-courses" class="font-label text-label-md text-jade-deep">مشاهده همه</a>
+      </div>
+      <article class="bg-card-white rounded-md border border-border-subtle overflow-hidden">
+        <div class="relative h-40 bg-pale-green">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDz7m5M-Jv7FdNhgNJOj_1x3x0wFTMu0Rbxi2CIEku53UlkceYl37tgRGe4GO5VferbsdxuI558YVoK3ZnP37ZW4mN1Tsqqz6uwdnBs8TVEbuNNDT69TDNoBLgG_Bg7pVQiVrI0_-nnwo-TNsPSAbcy71hKFZx5nVWxGKNFY-GYyGXpPrSiCr-LwNFY5UqeXlD77AgEznXMS2zriH9a50lflufl5pvypDLdQs96OH_ZviM4R00meA" alt="اصول طراحی رابط کاربری و دیزاین‌سیستم" class="w-full h-full object-cover">
+          <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-gold-tint text-navy font-label text-label-md">پرفروش‌ترین</span>
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-navy">اصول طراحی رابط کاربری و دیزاین‌سیستم</h3>
+          <span class="font-body text-body-md text-light-on-surface-variant">دکتر سارا محمدی • ۲۴ جلسه</span>
+          <div class="flex items-center justify-between pt-gutter-sm border-t border-border-subtle">
+            <span class="font-title text-title-md text-navy tabular-nums">۲,۴۵۰,۰۰۰ تومان</span>
+            <span class="font-label text-label-md text-navy tabular-nums">۴.۹ ★</span>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- 5. All Courses with Filters & Pagination (Warm White) -->
+    <section id="mobile-all-courses" class="bg-warm-white py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">همه دوره‌ها (۲۸)</h2>
+        <select aria-label="فیلتر سطح" class="rounded border border-border-subtle bg-card-white px-2.5 py-1.5 font-label text-label-md text-navy">
+          <option>همه سطوح</option>
+          <option>مقدماتی</option>
+          <option>متوسط</option>
+        </select>
+      </div>
+      <article class="bg-card-white rounded-md border border-border-subtle p-gutter-md flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md text-jade-deep">مقدماتی</span>
+        <h3 class="font-title text-title-md text-navy">مبانی طراحی تجربه کاربری برای تازه‌کارها</h3>
+        <div class="flex items-center justify-between text-light-on-surface-variant pt-gutter-xs">
+          <span class="font-body text-body-md">دکتر سارا محمدی</span>
+          <span class="font-title text-title-md text-navy tabular-nums">۱,۴۵۰,۰۰۰ تومان</span>
+        </div>
+      </article>
+      <nav aria-label="صفحه‌بندی" class="flex items-center justify-center gap-gutter-xs pt-gutter-sm">
+        <button type="button" aria-current="page" class="w-9 h-9 rounded bg-navy text-light-on-primary font-label text-label-md tabular-nums">۱</button>
+        <button type="button" class="w-9 h-9 rounded bg-card-white border border-border-subtle text-navy font-label text-label-md tabular-nums">۲</button>
+        <button type="button" class="w-9 h-9 rounded bg-card-white border border-border-subtle text-navy font-label text-label-md tabular-nums">۳</button>
+      </nav>
+    </section>
+
+    <!-- 6. Teachers in This Field (Pale Green) -->
+    <section class="bg-pale-green py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">اساتید این حوزه</h2>
+      <div class="flex flex-col gap-gutter-sm">
+        <article class="bg-card-white rounded-md border border-border-subtle p-gutter-md flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMoXUvukUs7JCVPauNW1zpyXAV7OxSKnmBRXV7AZD2EcVB77kVaNrXVySKzm9goxTwdIbNxCLezMhSK9F3jL8qxNey6kateP2Uf07JxRknUypi1cD1e_iWL0L8IMvXc40VfDnXuYpoVo8TOqkltccCtwNqFY0BDqfCXmsdrAyX9VsyMufimYr3vZ1UpwOooC3Ug0UrG9nSoPElgsqhhiTM4-aJa8KQWz2dA3lJPGbCmY4aHW0s" alt="دکتر سارا محمدی" class="w-16 h-16 rounded-full object-cover shrink-0">
+          <div>
+            <h3 class="font-title text-title-md text-navy">دکتر سارا محمدی</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">سرپرست طراحی محصول • ۹ دوره</p>
+          </div>
+        </article>
+        <article class="bg-card-white rounded-md border border-border-subtle p-gutter-md flex items-center gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEc85XfWOBhPgFNyJBqczlioMeL5hCEvrVmmEMkPh6FfHYDIfDUT8IHw6NcLDvSCzgsA4fWQb_QdnmTTsGBYd7P0xqQP_smQTTSwIMlfsy4yIhqPafKQwTM2mpd0AJgj8eYi-ldEZp0Lzj7VLabKWhLmzqFeFUdYCqMT8muJeSjhIuXuQAbtvfj50fAqFWIJGG8v0E0-_gOANDV7P1An1ibv_236chqDioB49hY-6YvASE4W6t2llZ" alt="مریم حسینی" class="w-16 h-16 rounded-full object-cover shrink-0">
+          <div>
+            <h3 class="font-title text-title-md text-navy">مریم حسینی</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">پژوهشگر ارشد UX • ۶ دوره</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. CTA (Warm White) -->
+    <section class="bg-warm-white py-section-sm px-gutter-md">
+      <div class="bg-card-white border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+        <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">آماده شروع یادگیری هستید؟</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">یک جلسه مشاوره رایگان برای انتخاب مسیر طراحی محصول رزرو کنید.</p>
+        <button type="button" class="w-full py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg">رزرو مشاوره رایگان</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. PUBLIC SHELL: Navy Footer (Mobile) -->
+  <footer class="bg-navy text-light-on-primary py-gutter-xl px-gutter-md flex flex-col gap-gutter-lg">
+    <div class="flex items-center gap-gutter-sm">
+      <span class="w-8 h-8 rounded bg-jade-deep text-light-on-secondary flex items-center justify-center">
+        <span class="material-symbols-outlined text-[18px]">school</span>
+      </span>
+      <span class="font-title text-title-md text-light-on-primary">آکادمی نوین</span>
+    </div>
+    <div class="grid grid-cols-2 gap-gutter-md text-pale-green font-body text-body-md">
+      <a href="#">دوره‌های تخصصی</a>
+      <a href="#">دسته‌بندی‌ها</a>
+      <a href="#">اساتید آکادمی</a>
+      <a href="#">پشتیبانی و تماس</a>
+    </div>
+    <p class="font-label text-label-md text-pale-green pt-gutter-md border-t border-light-on-primary/15">© ۱۴۰۵ آکادمی نوین</p>
+  </footer>
+
+
+
+</body></html>

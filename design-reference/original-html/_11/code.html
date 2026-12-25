@@ -1,0 +1,674 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آکادمی نوین — کلاس آنلاین، پکیج‌ها و دوره‌های تخصصی</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#263B50',
+        'jade': '#3F8878',
+        'jade-deep': '#2C6B5D',
+        'warm-white': '#F7F8F6',
+        'pale-green': '#E9EFED',
+        'matte-gold': '#D9A65A',
+        'text-primary': '#303A40',
+        'text-secondary': '#7A8589',
+        'border-subtle': '#E5E9E7',
+        'card-white': '#FFFFFF',
+        'jade-tint': '#E3F0EC',
+        'gold-tint': '#FAF2E4',
+        'light-primary': '#263B50',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#2C6B5D',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F8F6',
+        'light-on-surface': '#303A40',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#E9EFED',
+        'light-on-surface-variant': '#5A6569',
+        'light-outline': '#E5E9E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '26px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-white text-text-primary font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- 1. Header -->
+  <header class="sticky top-0 z-40 bg-card-white border-b border-border-subtle">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-xl">
+        <a href="#" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-10 h-10 rounded-md bg-navy text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]">school</span>
+          </span>
+          <span class="font-title text-title-lg text-navy">آکادمی نوین</span>
+        </a>
+        <nav class="flex items-center gap-gutter-lg" aria-label="منوی اصلی">
+          <a href="#packages" class="font-label text-label-lg text-navy hover:text-jade-deep transition-colors">کلاس آنلاین</a>
+          <a href="#courses" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">دوره‌ها</a>
+          <a href="#features" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">آزمون آزمایشی</a>
+          <a href="#articles" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">ویدیوهای رایگان</a>
+          <a href="#articles" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">وبلاگ</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-gutter-sm">
+        <button type="button" aria-label="جست‌وجو" class="w-10 h-10 rounded-full border border-border-subtle text-navy hover:bg-pale-green flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </button>
+        <button type="button" onclick="toggleCart(true)" aria-label="سبد خرید" class="relative w-10 h-10 rounded-full border border-border-subtle text-navy hover:bg-pale-green flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">shopping_cart</span>
+          <span id="cart-badge" class="absolute -top-1 -left-1 w-5 h-5 rounded-full bg-jade-deep text-light-on-secondary font-label text-label-md flex items-center justify-center tabular-nums">۲</span>
+        </button>
+        <a href="#packages" class="px-gutter-lg py-2.5 rounded-md bg-navy text-light-on-primary hover:bg-jade-deep transition-colors font-label text-label-lg">ورود / ثبت‌نام</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 2. Navy Hero -->
+    <section class="bg-navy text-light-on-primary py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-6 flex flex-col gap-gutter-md">
+          <h1 class="font-display text-display-lg text-light-on-primary">پلتفرم جامع کلاس آنلاین و فروش دوره‌های آموزشی</h1>
+          <p class="font-body text-body-lg text-pale-green">کلاس‌های زنده خود را با کیفیت پایدار برگزار کنید، پکیج ظرفیت مورد نیازتان را تهیه کنید و دوره‌های ویدیویی خود را به فروش برسانید.</p>
+
+          <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+            <div class="flex items-center gap-gutter-xs font-label text-label-lg text-pale-green">
+              <span class="material-symbols-outlined text-[20px] text-matte-gold">layers</span>
+              <span>محیط یکپارچه</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs font-label text-label-lg text-pale-green">
+              <span class="material-symbols-outlined text-[20px] text-matte-gold">verified_user</span>
+              <span>امنیت محتوا</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs font-label text-label-lg text-pale-green">
+              <span class="material-symbols-outlined text-[20px] text-matte-gold">videocam</span>
+              <span>ضبط ویدیو</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs font-label text-label-lg text-pale-green">
+              <span class="material-symbols-outlined text-[20px] text-matte-gold">bolt</span>
+              <span>اینترنت نیم‌بها</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-gutter-md pt-gutter-sm">
+            <a href="#packages" class="px-gutter-xl py-3.5 rounded-md bg-light-secondary text-light-on-secondary hover:bg-card-white hover:text-navy transition-colors font-label text-label-lg">خرید پکیج</a>
+            <a href="#packages" class="px-gutter-lg py-3.5 rounded-md border border-light-on-primary/30 text-light-on-primary hover:bg-light-on-primary/10 transition-colors font-label text-label-lg">دموی رایگان</a>
+          </div>
+        </div>
+
+        <div class="col-span-6">
+          <div class="bg-card-white rounded-lg border border-border-subtle p-gutter-md shadow-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5MsqHoysgaVh4QxBE2Hu2nuLFy98VMb_W7v6uUxjIw95cz97LHyGejaMy70ZdpMIl_RmEWIqJw2JXrqOaYgpW65T645ovmxKln1_rE4VvoAR6uaiu33HKBTAyTv92TlC_SKFZjfFlo7DrU3zd20lpW9_w_mwZU6hQgSr1hVRsqF0mM-xW7IACdNeNjYc5a-oX8-I8dl63XJ7W3uLNfF-rhFiwEz1KTkUYWeoyxsxoWLFMIzEVzf0Beu-JiA" alt="نمای محیط کلاس آنلاین" class="w-full h-80 object-cover rounded-md">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. "چرا ما؟": Three Illustrated Benefits Joined by a Dashed Line (Warm White) -->
+    <section class="bg-warm-white py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="text-center flex flex-col gap-gutter-xs max-w-xl mx-auto">
+          <h2 class="font-headline text-headline-lg text-navy">چرا آکادمی نوین؟</h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant">ساختار طراحی‌شده برای تجربه تدریس بی‌دردسر و فروش مطمئن آموزش.</p>
+        </div>
+
+        <div class="relative grid grid-cols-3 gap-gutter-xl items-start">
+          <!-- Connecting dashed line behind cards -->
+          <div class="hidden md:block absolute top-12 inset-x-24 border-t-2 border-dashed border-jade-deep/40 z-0"></div>
+
+          <div class="relative z-10 flex flex-col items-center text-center gap-gutter-md bg-card-white border border-border-subtle rounded-lg p-gutter-xl">
+            <div class="w-16 h-16 rounded-full bg-pale-green text-jade-deep flex items-center justify-center border border-border-subtle">
+              <span class="material-symbols-outlined text-[30px]">rocket_launch</span>
+            </div>
+            <h3 class="font-title text-title-lg text-navy">راه‌اندازی سریع در چند دقیقه</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">بدون نیاز به دانش فنی و نصب نرم‌افزار، اولین کلاس یا دوره خود را منتشر کنید.</p>
+          </div>
+
+          <div class="relative z-10 flex flex-col items-center text-center gap-gutter-md bg-card-white border border-border-subtle rounded-lg p-gutter-xl">
+            <div class="w-16 h-16 rounded-full bg-pale-green text-jade-deep flex items-center justify-center border border-border-subtle">
+              <span class="material-symbols-outlined text-[30px]">shield</span>
+            </div>
+            <h3 class="font-title text-title-lg text-navy">حفاظت کامل از محتوای آموزشی</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">رمزنگاری ویدیوهای ضبط‌شده و جلوگیری از دسترسی غیرمجاز به فایل‌های دوره.</p>
+          </div>
+
+          <div class="relative z-10 flex flex-col items-center text-center gap-gutter-md bg-card-white border border-border-subtle rounded-lg p-gutter-xl">
+            <div class="w-16 h-16 rounded-full bg-pale-green text-jade-deep flex items-center justify-center border border-border-subtle">
+              <span class="material-symbols-outlined text-[30px]">payments</span>
+            </div>
+            <h3 class="font-title text-title-lg text-navy">تسویه شفاف و ترافیک نیم‌بها</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">کاهش هزینه اینترنت برای دانشجویان و واریز مستقیم فروش دوره‌ها.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Features: Vertical Jade Tab Menu on Right, Content on Left (Pale Green) -->
+    <section id="features" class="bg-pale-green py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <h2 class="font-headline text-headline-lg text-navy">امکانات تخصصی کلاس و مدیریت آموزش</h2>
+        <div class="grid grid-cols-12 gap-gutter-xl items-stretch">
+          <!-- Vertical Jade Tab Menu (4 cols) -->
+          <div class="col-span-4 flex flex-col gap-gutter-sm" role="tablist" aria-orientation="vertical">
+            <button type="button" onclick="switchFeatureTab(&#39;live&#39;)" id="ftab-live" class="p-gutter-lg rounded-md bg-jade-deep text-light-on-secondary text-right flex items-center justify-between font-title text-title-md">
+              <span>مدیریت کلاس زنده و تخته سفید</span>
+              <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+            </button>
+            <button type="button" onclick="switchFeatureTab(&#39;exam&#39;)" id="ftab-exam" class="p-gutter-lg rounded-md bg-card-white border border-border-subtle text-navy hover:border-jade text-right flex items-center justify-between font-title text-title-md">
+              <span>آزمون‌ساز و بانک سوال</span>
+              <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+            </button>
+            <button type="button" onclick="switchFeatureTab(&#39;store&#39;)" id="ftab-store" class="p-gutter-lg rounded-md bg-card-white border border-border-subtle text-navy hover:border-jade text-right flex items-center justify-between font-title text-title-md">
+              <span>فروشگاه دوره و کد تخفیف</span>
+              <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+            </button>
+            <button type="button" onclick="switchFeatureTab(&#39;report&#39;)" id="ftab-report" class="p-gutter-lg rounded-md bg-card-white border border-border-subtle text-navy hover:border-jade text-right flex items-center justify-between font-title text-title-md">
+              <span>گزارش حضور و غیاب و کارنامه</span>
+              <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+            </button>
+          </div>
+
+          <!-- Content Left (8 cols) -->
+          <div class="col-span-8 bg-card-white border border-border-subtle rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div id="fpanel-live" class="flex flex-col gap-gutter-md">
+              <h3 class="font-headline text-headline-md text-navy">کلاس زنده با امکانات کامل تعاملی</h3>
+              <p class="font-body text-body-lg text-text-primary">تخته سفید چندصفحه‌ای، اشتراک‌گذاری همزمان تصویر و فایل PDF، اتاقک‌های گروهی و امکان دست‌بلند کردن برای پرسش و پاسخ.</p>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5MsqHoysgaVh4QxBE2Hu2nuLFy98VMb_W7v6uUxjIw95cz97LHyGejaMy70ZdpMIl_RmEWIqJw2JXrqOaYgpW65T645ovmxKln1_rE4VvoAR6uaiu33HKBTAyTv92TlC_SKFZjfFlo7DrU3zd20lpW9_w_mwZU6hQgSr1hVRsqF0mM-xW7IACdNeNjYc5a-oX8-I8dl63XJ7W3uLNfF-rhFiwEz1KTkUYWeoyxsxoWLFMIzEVzf0Beu-JiA" alt="کلاس زنده" class="w-full h-64 object-cover rounded-md border border-border-subtle">
+            </div>
+            <div id="fpanel-exam" hidden class="flex flex-col gap-gutter-md">
+              <h3 class="font-headline text-headline-md text-navy">آزمون آنلاین با تصحیح خودکار</h3>
+              <p class="font-body text-body-lg text-text-primary">طراحی آزمون‌های زمان‌دار تستی و تشریحی، تصادفی‌سازی سوالات و صدور کارنامه تحلیلی بلافاصله پس از اتمام آزمون.</p>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrArKYJOiwKCo_5UF06FKlcYGttipQtEnZaCsvQIX0i2uyJTiDZRnrIHlXEDpL9PjGG9DMvNzbzxK7dWsARzrh1M-42AuZlYcJwm4YU6Lm10JmqCyPvNtnUJWbt4ba2uFyN8L9v18Sz48Kz0QbLgRJGOijrxoksgR4rjqzvOsbT6fPgoD5HiPYjyhzGvYQ1rryLGwnqaLwlRLc_082iVbfBSuu2QgDLetqSTWndvZLRi0Q33DNVolC-FI3DE" alt="آزمون آنلاین" class="w-full h-64 object-cover rounded-md border border-border-subtle">
+            </div>
+            <div id="fpanel-store" hidden class="flex flex-col gap-gutter-md">
+              <h3 class="font-headline text-headline-md text-navy">فروش دوره‌های ویدیویی و پکیج‌ها</h3>
+              <p class="font-body text-body-lg text-text-primary">تعریف کد تخفیف، فروش اقساطی یا نقدی، سبد خرید یکپارچه و دسترسی خودکار دانشجو بلافاصله پس از پرداخت.</p>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDz7m5M-Jv7FdNhgNJOj_1x3x0wFTMu0Rbxi2CIEku53UlkceYl37tgRGe4GO5VferbsdxuI558YVoK3ZnP37ZW4mN1Tsqqz6uwdnBs8TVEbuNNDT69TDNoBLgG_Bg7pVQiVrI0_-nnwo-TNsPSAbcy71hKFZx5nVWxGKNFY-GYyGXpPrSiCr-LwNFY5UqeXlD77AgEznXMS2zriH9a50lflufl5pvypDLdQs96OH_ZviM4R00meA" alt="فروشگاه دوره" class="w-full h-64 object-cover rounded-md border border-border-subtle">
+            </div>
+            <div id="fpanel-report" hidden class="flex flex-col gap-gutter-md">
+              <h3 class="font-headline text-headline-md text-navy">پایش دقیق حضور و پیشرفت</h3>
+              <p class="font-body text-body-lg text-text-primary">ثبت خودکار ساعت ورود و خروج هر دانش‌پذیر، گزارش فعالیت در کلاس و خروجی اکسل با یک کلیک.</p>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2WE8upME4u8y7z4GvoULzc0O5as4SRbPpl9BOrMkqKICepiU9gH4uq9i-gSjh9BmeA6PCnvYGgFiozf33Svqi_DK3kN_hw_BeeUjRVzV0lQP255BqJ84z6zxyXEpK6NNPTIIx6WTseMB-mlphdnrYM9q52DOJmrjvHCVg0ikw3x7qBOmqAjPnIjCiI4jENGkzrs3xdKHreFMb_BDH3SMv-TYfd3I8IuiNgDlCjl3MDEVPwDrBZXPxq3JszIo" alt="گزارش حضور و غیاب" class="w-full h-64 object-cover rounded-md border border-border-subtle">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Class Packages: Monthly/Yearly Switch, Cards by Capacity (10, 30, 50, 100), Free Demo, Highlighted "پیشنهاد ما" (Warm White) -->
+    <section id="packages" class="bg-warm-white py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg text-navy">پکیج‌های کلاس آنلاین</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant">ظرفیت مورد نیاز خود را انتخاب کنید و بلافاصله کلاس خود را فعال سازید.</p>
+          </div>
+          <div class="inline-flex items-center rounded-md bg-card-white p-1 border border-border-subtle">
+            <button type="button" onclick="setBilling(&#39;monthly&#39;)" id="bill-monthly" class="px-gutter-md py-2 rounded font-label text-label-lg text-light-on-surface-variant">ماهانه</button>
+            <button type="button" onclick="setBilling(&#39;yearly&#39;)" id="bill-yearly" class="px-gutter-md py-2 rounded font-label text-label-lg bg-jade-deep text-light-on-secondary">سالانه (۲۰٪ تخفیف)</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-5 gap-gutter-md items-stretch">
+          <!-- Free Demo Card -->
+          <article class="bg-card-white border border-border-subtle rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-jade-deep">تست رایگان</span>
+            <h3 class="font-title text-title-lg text-navy">دموی رایگان</h3>
+            <p class="font-headline text-headline-md text-navy">۰ تومان</p>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-text-primary flex-1">
+              <li>تا ۵ کاربر همزمان</li>
+              <li>تخته سفید و چت</li>
+              <li>۴۵ دقیقه جلسه تست</li>
+            </ul>
+            <button type="button" onclick="addToCart(&#39;پکیج دموی رایگان&#39;, 0)" class="w-full py-2.5 rounded-md border border-border-subtle text-navy hover:bg-pale-green font-label text-label-lg">شروع دمو</button>
+          </article>
+
+          <!-- 10 Users -->
+          <article class="bg-card-white border border-border-subtle rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۱۰ کاربر</span>
+            <h3 class="font-title text-title-lg text-navy">پکیج خصوصی</h3>
+            <p class="pkg-price font-headline text-headline-md text-navy tabular-nums" data-m="۳۵۰,۰۰۰" data-y="۲۸۰,۰۰۰">۲۸۰,۰۰۰ تومان</p>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-text-primary flex-1">
+              <li>ضبط ابری جلسات</li>
+              <li>ترافیک نیم‌بها</li>
+              <li>پشتیبانی تیکتی</li>
+            </ul>
+            <button type="button" onclick="addToCart(&#39;پکیج ۱۰ کاربره کلاس آنلاین&#39;, 280000)" class="w-full py-2.5 rounded-md bg-light-secondary text-light-on-secondary hover:bg-navy font-label text-label-lg">افزودن به سبد خرید</button>
+          </article>
+
+          <!-- 30 Users -->
+          <article class="bg-card-white border border-border-subtle rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۳۰ کاربر</span>
+            <h3 class="font-title text-title-lg text-navy">پکیج کلاس</h3>
+            <p class="pkg-price font-headline text-headline-md text-navy tabular-nums" data-m="۷۹۰,۰۰۰" data-y="۶۳۰,۰۰۰">۶۳۰,۰۰۰ تومان</p>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-text-primary flex-1">
+              <li>آزمون‌ساز کلاسی</li>
+              <li>حضور و غیاب خودکار</li>
+              <li>اتاقک‌های گروهی</li>
+            </ul>
+            <button type="button" onclick="addToCart(&#39;پکیج ۳۰ کاربره کلاس آنلاین&#39;, 630000)" class="w-full py-2.5 rounded-md bg-light-secondary text-light-on-secondary hover:bg-navy font-label text-label-lg">افزودن به سبد خرید</button>
+          </article>
+
+          <!-- 50 Users (Highlighted "پیشنهاد ما" in matte gold) -->
+          <article class="bg-card-white border-2 border-jade-deep rounded-lg p-gutter-lg flex flex-col gap-gutter-md relative">
+            <span class="self-start px-2.5 py-0.5 rounded-full bg-matte-gold text-navy font-label text-label-md">پیشنهاد ما</span>
+            <h3 class="font-title text-title-lg text-navy tabular-nums">پکیج ۵۰ کاربر</h3>
+            <p class="pkg-price font-headline text-headline-md text-navy tabular-nums" data-m="۱,۲۰۰,۰۰۰" data-y="۹۶۰,۰۰۰">۹۶۰,۰۰۰ تومان</p>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-text-primary flex-1">
+              <li>تمام امکانات کلاس</li>
+              <li>دامنه اختصاصی</li>
+              <li>پشتیبانی تلفنی</li>
+            </ul>
+            <button type="button" onclick="addToCart(&#39;پکیج ۵۰ کاربره کلاس آنلاین&#39;, 960000)" class="w-full py-2.5 rounded-md bg-navy text-light-on-primary hover:bg-jade-deep font-label text-label-lg">افزودن به سبد خرید</button>
+          </article>
+
+          <!-- 100 Users -->
+          <article class="bg-card-white border border-border-subtle rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۱۰۰ کاربر</span>
+            <h3 class="font-title text-title-lg text-navy">پکیج آموزشگاه</h3>
+            <p class="pkg-price font-headline text-headline-md text-navy tabular-nums" data-m="۲,۱۰۰,۰۰۰" data-y="۱,۶۸۰,۰۰۰">۱,۶۸۰,۰۰۰ تومان</p>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-text-primary flex-1">
+              <li>پنل مدیریت چند مدرس</li>
+              <li>گزارش‌گیری جامع</li>
+              <li>صدور فاکتور رسمی</li>
+            </ul>
+            <button type="button" onclick="addToCart(&#39;پکیج ۱۰۰ کاربره آموزشگاه&#39;, 1680000)" class="w-full py-2.5 rounded-md bg-light-secondary text-light-on-secondary hover:bg-navy font-label text-label-lg">افزودن به سبد خرید</button>
+          </article>
+        </div>
+
+        <div class="text-center">
+          <a href="#consultation" class="inline-flex items-center gap-1.5 font-label text-label-lg text-jade-deep hover:underline">
+            <span>مشاهده همه ظرفیت‌ها (تا ۱,۰۰۰ کاربر همزمان)</span>
+            <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Courses for Sale: Category Chips + Course Cards (Pale Green) -->
+    <section id="courses" class="bg-pale-green py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <h2 class="font-headline text-headline-lg text-navy">دوره‌های آماده خرید</h2>
+          <div class="flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" class="px-gutter-md py-2 rounded-full bg-jade-deep text-light-on-secondary font-label text-label-md">همه</button>
+            <button type="button" class="px-gutter-md py-2 rounded-full bg-card-white border border-border-subtle text-navy font-label text-label-md">طراحی محصول</button>
+            <button type="button" class="px-gutter-md py-2 rounded-full bg-card-white border border-border-subtle text-navy font-label text-label-md">برنامه‌نویسی</button>
+            <button type="button" class="px-gutter-md py-2 rounded-full bg-card-white border border-border-subtle text-navy font-label text-label-md">علم داده</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="bg-card-white border border-border-subtle rounded-lg overflow-hidden flex flex-col h-full">
+            <div class="relative h-48 bg-warm-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDz7m5M-Jv7FdNhgNJOj_1x3x0wFTMu0Rbxi2CIEku53UlkceYl37tgRGe4GO5VferbsdxuI558YVoK3ZnP37ZW4mN1Tsqqz6uwdnBs8TVEbuNNDT69TDNoBLgG_Bg7pVQiVrI0_-nnwo-TNsPSAbcy71hKFZx5nVWxGKNFY-GYyGXpPrSiCr-LwNFY5UqeXlD77AgEznXMS2zriH9a50lflufl5pvypDLdQs96OH_ZviM4R00meA" alt="طراحی رابط کاربری" class="w-full h-full object-cover">
+              <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-matte-gold text-navy font-label text-label-md tabular-nums">۲۰٪ تخفیف</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <h3 class="font-title text-title-lg text-navy">اصول طراحی رابط کاربری و دیزاین‌سیستم</h3>
+              <span class="font-body text-body-md text-light-on-surface-variant">مدرس: دکتر سارا محمدی</span>
+              <div class="flex items-center justify-between pt-gutter-md border-t border-border-subtle mt-auto">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-md text-light-on-surface-variant line-through tabular-nums">۳,۰۶۰,۰۰۰ تومان</span>
+                  <span class="font-title text-title-md text-navy tabular-nums">۲,۴۵۰,۰۰۰ تومان</span>
+                </div>
+                <button type="button" onclick="addToCart(&#39;دوره طراحی رابط کاربری&#39;, 2450000)" class="px-gutter-md py-2 rounded-md bg-light-secondary text-light-on-secondary hover:bg-navy font-label text-label-md">افزودن به سبد</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-card-white border border-border-subtle rounded-lg overflow-hidden flex flex-col h-full">
+            <div class="relative h-48 bg-warm-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOSd0CR1KpiE53qdpNUyps27wGejzz-rmfSyOZQ8Lj6gHfdG3M50cHylAF7_io-50k_GonSX5195GPcc4bp2xusEwCYzL7hkN-Lo7NFAR3-GMyd9t1zfsP8U0joIT4I0JsxrKugExhTYq-ug8d6YVfpBxwlSEH8a6b4S2IKDw2uOsNTd1skzRaPSvXkOMdIoJtSdQPI3_YlUMpR3e9oQxSUPHPr4e2rwS0yR-mLXfMNW4mIqfTgw" alt="معماری فرانت‌اند" class="w-full h-full object-cover">
+              <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-matte-gold text-navy font-label text-label-md tabular-nums">۱۵٪ تخفیف</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <h3 class="font-title text-title-lg text-navy">معماری فرانت‌اند با ریکت و تایپ‌اسکریپت</h3>
+              <span class="font-body text-body-md text-light-on-surface-variant">مدرس: امیرحسین کریمی</span>
+              <div class="flex items-center justify-between pt-gutter-md border-t border-border-subtle mt-auto">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-md text-light-on-surface-variant line-through tabular-nums">۳,۴۰۰,۰۰۰ تومان</span>
+                  <span class="font-title text-title-md text-navy tabular-nums">۲,۹۰۰,۰۰۰ تومان</span>
+                </div>
+                <button type="button" onclick="addToCart(&#39;دوره معماری فرانت‌اند&#39;, 2900000)" class="px-gutter-md py-2 rounded-md bg-light-secondary text-light-on-secondary hover:bg-navy font-label text-label-md">افزودن به سبد</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="bg-card-white border border-border-subtle rounded-lg overflow-hidden flex flex-col h-full">
+            <div class="relative h-48 bg-warm-white">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2WE8upME4u8y7z4GvoULzc0O5as4SRbPpl9BOrMkqKICepiU9gH4uq9i-gSjh9BmeA6PCnvYGgFiozf33Svqi_DK3kN_hw_BeeUjRVzV0lQP255BqJ84z6zxyXEpK6NNPTIIx6WTseMB-mlphdnrYM9q52DOJmrjvHCVg0ikw3x7qBOmqAjPnIjCiI4jENGkzrs3xdKHreFMb_BDH3SMv-TYfd3I8IuiNgDlCjl3MDEVPwDrBZXPxq3JszIo" alt="تحلیل داده با پایتون" class="w-full h-full object-cover">
+              <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full bg-matte-gold text-navy font-label text-label-md tabular-nums">۲۵٪ تخفیف</span>
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <h3 class="font-title text-title-lg text-navy">تحلیل داده کاربردی با پایتون و پانداس</h3>
+              <span class="font-body text-body-md text-light-on-surface-variant">مدرس: کیانوش بهرامی</span>
+              <div class="flex items-center justify-between pt-gutter-md border-t border-border-subtle mt-auto">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-md text-light-on-surface-variant line-through tabular-nums">۲,۸۶۰,۰۰۰ تومان</span>
+                  <span class="font-title text-title-md text-navy tabular-nums">۲,۱۵۰,۰۰۰ تومان</span>
+                </div>
+                <button type="button" onclick="addToCart(&#39;دوره تحلیل داده با پایتون&#39;, 2150000)" class="px-gutter-md py-2 rounded-md bg-light-secondary text-light-on-secondary hover:bg-navy font-label text-label-md">افزودن به سبد</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Trust Strip (Warm White) -->
+    <section class="bg-warm-white border-y border-border-subtle py-gutter-xl">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-4 gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <span class="w-11 h-11 rounded-full bg-pale-green text-jade-deep flex items-center justify-center shrink-0"><span class="material-symbols-outlined">lock</span></span>
+          <div><h3 class="font-title text-title-md text-navy">پرداخت امن شتابی</h3><p class="font-label text-label-md text-light-on-surface-variant">درگاه بانکی رمزنگاری‌شده</p></div>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <span class="w-11 h-11 rounded-full bg-pale-green text-jade-deep flex items-center justify-center shrink-0"><span class="material-symbols-outlined">flash_on</span></span>
+          <div><h3 class="font-title text-title-md text-navy">فعال‌سازی آنی</h3><p class="font-label text-label-md text-light-on-surface-variant">دسترسی فوری پس از خرید</p></div>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <span class="w-11 h-11 rounded-full bg-pale-green text-jade-deep flex items-center justify-center shrink-0"><span class="material-symbols-outlined">receipt_long</span></span>
+          <div><h3 class="font-title text-title-md text-navy">صدور فاکتور رسمی</h3><p class="font-label text-label-md text-light-on-surface-variant">ویژه سازمان‌ها و مدارس</p></div>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <span class="w-11 h-11 rounded-full bg-pale-green text-jade-deep flex items-center justify-center shrink-0"><span class="material-symbols-outlined">support_agent</span></span>
+          <div><h3 class="font-title text-title-md text-navy">پشتیبانی تخصصی</h3><p class="font-label text-label-md text-light-on-surface-variant">پاسخ‌گویی در روزهای کاری</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Customers Carousel (Pale Green) -->
+    <section class="bg-pale-green py-section-sm">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex items-center justify-between gap-gutter-lg">
+        <span class="font-title text-title-md text-navy shrink-0">مشتریان و همکاران آموزشی:</span>
+        <div class="flex items-center gap-gutter-md overflow-hidden">
+          <span class="px-gutter-lg py-2.5 rounded-md bg-card-white border border-border-subtle font-label text-label-lg text-navy">موسسه آموزش عالی</span>
+          <span class="px-gutter-lg py-2.5 rounded-md bg-card-white border border-border-subtle font-label text-label-lg text-navy">دبیرستان نمونه</span>
+          <span class="px-gutter-lg py-2.5 rounded-md bg-card-white border border-border-subtle font-label text-label-lg text-navy">آموزشگاه فناوری</span>
+          <span class="px-gutter-lg py-2.5 rounded-md bg-card-white border border-border-subtle font-label text-label-lg text-navy">مرکز زبان</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Articles Carousel with "مقاله‌های بیشتر" (Warm White) -->
+    <section id="articles" class="bg-warm-white py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-lg text-navy">تازه‌ترین مقاله‌های آموزشی</h2>
+          <a href="#" class="inline-flex items-center gap-1 font-label text-label-lg text-jade-deep hover:underline">
+            <span>مقاله‌های بیشتر</span>
+            <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-gutter-lg">
+          <article class="bg-card-white border border-border-subtle rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZCcA-hlnIt0bHmYAwIhmYjv0HEr8lymxOaeGSwIJoVIUkSFz6qblZFWSCuZBMlCHxXUnvw64urZ-Z4PF8VGRr56v4nzI4l-AclbhvP-R2ppEmAohQGZDBzbz4nafIeiSRLgbiXi4DNKCNn3tZr0PKXQWjOj02eo5KSgC5ow_9_6C7KK1zIZhaPVqOnvlneZqSmUAgU_6IcPlmMdQIUC9Y3C0SPMwV076a6ByYHd8eY88ogj9flNUIg6oKkw" alt="راهنمای برگزاری کلاس تعاملی" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-jade-deep tabular-nums">۱۴ آذر ۱۴۰۵</span>
+              <h3 class="font-title text-title-md text-navy">چگونه مشارکت دانش‌آموزان را در کلاس آنلاین افزایش دهیم؟</h3>
+            </div>
+          </article>
+          <article class="bg-card-white border border-border-subtle rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrArKYJOiwKCo_5UF06FKlcYGttipQtEnZaCsvQIX0i2uyJTiDZRnrIHlXEDpL9PjGG9DMvNzbzxK7dWsARzrh1M-42AuZlYcJwm4YU6Lm10JmqCyPvNtnUJWbt4ba2uFyN8L9v18Sz48Kz0QbLgRJGOijrxoksgR4rjqzvOsbT6fPgoD5HiPYjyhzGvYQ1rryLGwnqaLwlRLc_082iVbfBSuu2QgDLetqSTWndvZLRi0Q33DNVolC-FI3DE" alt="طراحی آزمون استاندارد" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-jade-deep tabular-nums">۹ آذر ۱۴۰۵</span>
+              <h3 class="font-title text-title-md text-navy">اصول طراحی آزمون آنلاین عادلانه و بدون خطا</h3>
+            </div>
+          </article>
+          <article class="bg-card-white border border-border-subtle rounded-lg overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYdGVvo1NIxT0RzXWm4biVx5EBL5I7Qjf2mdi4gILZkXNxV4rrW6Sae27sBYGN4TcAlAQdZUyjEKOXtictn2U_JoFOW_bAtRQPTTF8g31CtwVFFss8ji57X84k3V0ShWcuI3fUNxL9ug1GQsH6rDa_s2k3bYqBQCFH7B3AMurhkA2u6EmzR6Uh1MdexB_gW9uRpF9twtIsp5ivFlvD12BgEcDYjWave_nZdFy7wONoo0onCCvgAw" alt="برگزاری وبینار موفق" class="w-full h-44 object-cover">
+            <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-md text-jade-deep tabular-nums">۲ آذر ۱۴۰۵</span>
+              <h3 class="font-title text-title-md text-navy">چک‌لیست تجهیزات ساده برای ضبط دوره‌های باکیفیت</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. FAQ Accordion & 11. Consultation and Online Chat Box (Pale Green) -->
+    <section id="consultation" class="bg-pale-green py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-start">
+        <!-- FAQ Accordion (7 cols) -->
+        <div class="col-span-7 flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-md text-navy">پرسش‌های متداول خرید و راه‌اندازی</h2>
+          <div class="bg-card-white border border-border-subtle rounded-md overflow-hidden">
+            <button type="button" onclick="toggleStoreFaq(&#39;sfaq-1&#39;)" class="w-full p-gutter-lg flex items-center justify-between text-right">
+              <span class="font-title text-title-md text-navy">پس از خرید پکیج، چقدر طول می‌کشد تا کلاس فعال شود؟</span>
+              <span class="material-symbols-outlined text-jade-deep">expand_more</span>
+            </button>
+            <div id="sfaq-1" class="px-gutter-lg pb-gutter-lg font-body text-body-md text-text-primary border-t border-border-subtle pt-gutter-md">
+              بلافاصله پس از تایید پرداخت آنلاین، پنل اختصاصی و لینک کلاس شما آماده استفاده است.
+            </div>
+          </div>
+          <div class="bg-card-white border border-border-subtle rounded-md overflow-hidden">
+            <button type="button" onclick="toggleStoreFaq(&#39;sfaq-2&#39;)" class="w-full p-gutter-lg flex items-center justify-between text-right">
+              <span class="font-title text-title-md text-navy">آیا می‌توانم در میانه دوره ظرفیت پکیج را ارتقا دهم؟</span>
+              <span class="material-symbols-outlined text-navy">chevron_left</span>
+            </button>
+            <div id="sfaq-2" hidden class="px-gutter-lg pb-gutter-lg font-body text-body-md text-text-primary border-t border-border-subtle pt-gutter-md">
+              بله، در هر زمان می‌توانید تنها با پرداخت مابه‌التفاوت، ظرفیت کلاس خود را افزایش دهید.
+            </div>
+          </div>
+        </div>
+
+        <!-- 11. Consultation and Online Chat Box (5 cols) -->
+        <div class="col-span-5 bg-card-white border border-border-subtle rounded-lg p-gutter-xl flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-jade-tint text-jade-deep flex items-center justify-center"><span class="material-symbols-outlined">chat</span></span>
+            <div>
+              <h3 class="font-title text-title-lg text-navy">مشاوره و گفت‌وگوی آنلاین</h3>
+              <span class="font-label text-label-md text-jade-deep">پاسخ‌گویی سریع کارشناسان فروش</span>
+            </div>
+          </div>
+          <input type="text" placeholder="نام و شماره تماس شما..." class="w-full rounded-md border border-border-subtle bg-warm-white px-gutter-md py-2.5 text-body-md text-text-primary focus:border-jade focus:ring-jade">
+          <button type="button" class="w-full py-3 rounded-md bg-navy text-light-on-primary hover:bg-jade-deep transition-colors font-label text-label-lg">شروع گفت‌وگو و مشاوره</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. Jade-to-Navy Footer with Gentle Wave -->
+  <div class="bg-pale-green">
+    <svg viewBox="0 0 1440 60" class="w-full h-12 block" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,32 C360,64 1080,0 1440,32 L1440,60 L0,60 Z" fill="#263B50"></path>
+    </svg>
+  </div>
+  <footer class="bg-navy text-light-on-primary pt-gutter-xl pb-gutter-xl">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-12 gap-gutter-lg pb-gutter-xl border-b border-light-on-primary/15">
+        <div class="col-span-4 flex flex-col gap-gutter-md">
+          <span class="font-title text-title-lg text-light-on-primary">خبرنامه آکادمی نوین</span>
+          <p class="font-body text-body-md text-pale-green">از جدیدترین تخفیف‌های پکیج‌ها و دوره‌ها باخبر شوید.</p>
+          <div class="flex gap-2">
+            <input type="email" placeholder="ایمیل شما..." class="flex-1 rounded-md border border-light-on-primary/20 bg-light-on-primary/10 px-3 py-2 text-body-md text-light-on-primary placeholder:text-pale-green">
+            <button type="button" class="px-gutter-md py-2 rounded-md bg-jade-deep text-light-on-secondary font-label text-label-lg">عضویت</button>
+          </div>
+        </div>
+        <div class="col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary">لینک‌های مهم</h3>
+          <a href="#packages" class="font-body text-body-md text-pale-green hover:underline">پکیج کلاس آنلاین</a>
+          <a href="#courses" class="font-body text-body-md text-pale-green hover:underline">دوره‌های تخصصی</a>
+          <a href="#articles" class="font-body text-body-md text-pale-green hover:underline">وبلاگ</a>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary">تماس و پشتیبانی</h3>
+          <p class="font-body text-body-md text-pale-green tabular-nums">تلفن: ۰۲۱-۸۸۴۵۱۲۰۰</p>
+          <p class="font-body text-body-md text-pale-green">ایمیل: support@novin.ir</p>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary">نماد اعتماد</h3>
+          <div class="bg-light-on-primary/10 border border-light-on-primary/20 rounded-md p-3 flex items-center gap-2 text-pale-green">
+            <span class="material-symbols-outlined text-matte-gold">verified_user</span>
+            <span class="font-label text-label-md">نماد اعتماد الکترونیکی</span>
+          </div>
+        </div>
+      </div>
+      <div class="flex items-center justify-between text-pale-green">
+        <p class="font-label text-label-md">© ۱۴۰۵ آکادمی نوین. تمامی حقوق محفوظ است.</p>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#" class="font-label text-label-md hover:underline">تلگرام</a>
+          <a href="#" class="font-label text-label-md hover:underline">اینستاگرام</a>
+          <a href="#" class="font-label text-label-md hover:underline">لینکدین</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-in Cart Drawer -->
+  <div id="cart-drawer" hidden class="fixed inset-0 z-50 bg-navy/50 flex justify-end">
+    <div class="w-96 bg-card-white h-full p-gutter-lg flex flex-col justify-between">
+      <div class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between pb-gutter-sm border-b border-border-subtle">
+          <h2 class="font-title text-title-lg text-navy">سبد خرید</h2>
+          <button type="button" onclick="toggleCart(false)" aria-label="بستن سبد خرید" class="w-8 h-8 rounded-full bg-warm-white text-navy flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+        <div id="cart-items" class="flex flex-col gap-gutter-sm">
+          <div class="bg-warm-white border border-border-subtle rounded-md p-3 flex items-center justify-between">
+            <div>
+              <p class="font-title text-title-md text-navy">پکیج ۵۰ کاربره کلاس آنلاین</p>
+              <span class="font-label text-label-md text-jade-deep tabular-nums">۹۶۰,۰۰۰ تومان</span>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant text-[18px]">delete_outline</span>
+          </div>
+          <div class="bg-warm-white border border-border-subtle rounded-md p-3 flex items-center justify-between">
+            <div>
+              <p class="font-title text-title-md text-navy">دوره طراحی رابط کاربری</p>
+              <span class="font-label text-label-md text-jade-deep tabular-nums">۲,۴۵۰,۰۰۰ تومان</span>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant text-[18px]">delete_outline</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-border-subtle">
+        <div class="flex gap-2">
+          <input type="text" placeholder="کد تخفیف دارید؟" class="flex-1 rounded border border-border-subtle bg-warm-white px-3 py-2 text-body-md text-navy">
+          <button type="button" class="px-3 py-2 rounded bg-pale-green text-navy font-label text-label-md">اعمال</button>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface-variant">جمع کل</span>
+          <span class="font-title text-title-lg text-navy tabular-nums">۳,۴۱۰,۰۰۰ تومان</span>
+        </div>
+        <button type="button" class="w-full py-3 rounded-md bg-light-secondary text-light-on-secondary font-label text-label-lg">تکمیل خرید و پرداخت</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Added to Cart Toast -->
+  <div id="cart-toast" hidden class="fixed bottom-6 left-6 z-50 bg-navy text-light-on-primary px-gutter-lg py-3 rounded-md shadow-lg flex items-center gap-gutter-sm">
+    <span class="material-symbols-outlined text-matte-gold">check_circle</span>
+    <span id="toast-msg" class="font-label text-label-lg">به سبد خرید اضافه شد</span>
+  </div>
+
+  <script>
+    var cartCount = 2;
+    function toggleCart(show) {
+      document.getElementById('cart-drawer').hidden = !show;
+    }
+    function addToCart(title, price) {
+      cartCount += 1;
+      document.getElementById('cart-badge').textContent = cartCount.toString().replace(/\d/g, function(d){ return ['۰','۱','۲','۳','۴','۵','۶','۷','۸','۹'][d]; });
+      var toast = document.getElementById('cart-toast');
+      document.getElementById('toast-msg').textContent = '«' + title + '» به سبد خرید اضافه شد';
+      toast.hidden = false;
+      setTimeout(function(){ toast.hidden = true; }, 3000);
+    }
+    function switchFeatureTab(key) {
+      ['live','exam','store','report'].forEach(function(k) {
+        document.getElementById('fpanel-' + k).hidden = k !== key;
+        document.getElementById('ftab-' + k).className = k === key
+          ? 'p-gutter-lg rounded-md bg-jade-deep text-light-on-secondary text-right flex items-center justify-between font-title text-title-md'
+          : 'p-gutter-lg rounded-md bg-card-white border border-border-subtle text-navy hover:border-jade text-right flex items-center justify-between font-title text-title-md';
+      });
+    }
+    function setBilling(mode) {
+      document.getElementById('bill-monthly').className = mode === 'monthly'
+        ? 'px-gutter-md py-2 rounded font-label text-label-lg bg-jade-deep text-light-on-secondary'
+        : 'px-gutter-md py-2 rounded font-label text-label-lg text-light-on-surface-variant';
+      document.getElementById('bill-yearly').className = mode === 'yearly'
+        ? 'px-gutter-md py-2 rounded font-label text-label-lg bg-jade-deep text-light-on-secondary'
+        : 'px-gutter-md py-2 rounded font-label text-label-lg text-light-on-surface-variant';
+      document.querySelectorAll('.pkg-price').forEach(function(el) {
+        el.textContent = (mode === 'monthly' ? el.getAttribute('data-m') : el.getAttribute('data-y')) + ' تومان';
+      });
+    }
+    function toggleStoreFaq(id) {
+      document.getElementById(id).hidden = !document.getElementById(id).hidden;
+    }
+  </script>
+
+
+</body></html>

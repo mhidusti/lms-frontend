@@ -1,0 +1,197 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>پروفایل مدرس (موبایل) — آکادمی نوین</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#263B50',
+        'jade': '#3F8878',
+        'jade-deep': '#2C6B5D',
+        'warm-white': '#F7F8F6',
+        'pale-green': '#E9EFED',
+        'matte-gold': '#D9A65A',
+        'text-primary': '#303A40',
+        'text-secondary': '#7A8589',
+        'border-subtle': '#E5E9E7',
+        'card-white': '#FFFFFF',
+        'jade-tint': '#E3F0EC',
+        'gold-tint': '#FAF2E4',
+        'light-primary': '#263B50',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#2C6B5D',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F8F6',
+        'light-on-surface': '#303A40',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#E9EFED',
+        'light-on-surface-variant': '#5A6569',
+        'light-outline': '#E5E9E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '26px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+  </style>
+</head>
+<body class="bg-warm-white text-text-primary font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- 1. PUBLIC SHELL (Mobile) -->
+  <div class="bg-jade-deep text-light-on-secondary py-2 px-gutter-md text-center">
+    <p class="font-label text-label-md">۲۰٪ تخفیف ثبت‌نام ترم زمستان ۱۴۰۵ تا ۲۵ آذر</p>
+  </div>
+  <header class="sticky top-0 z-40 bg-card-white border-b border-border-subtle">
+    <div class="px-gutter-md h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-gutter-sm">
+        <span class="w-9 h-9 rounded bg-navy text-light-on-primary flex items-center justify-center"><span class="material-symbols-outlined text-[20px]">school</span></span>
+        <span class="font-title text-title-md text-navy">آکادمی نوین</span>
+      </a>
+      <button type="button" aria-label="منو" class="w-9 h-9 rounded border border-border-subtle text-navy flex items-center justify-center"><span class="material-symbols-outlined text-[20px]">menu</span></button>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 2. Profile Hero -->
+    <section class="bg-navy text-light-on-primary py-gutter-xl px-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMoXUvukUs7JCVPauNW1zpyXAV7OxSKnmBRXV7AZD2EcVB77kVaNrXVySKzm9goxTwdIbNxCLezMhSK9F3jL8qxNey6kateP2Uf07JxRknUypi1cD1e_iWL0L8IMvXc40VfDnXuYpoVo8TOqkltccCtwNqFY0BDqfCXmsdrAyX9VsyMufimYr3vZ1UpwOooC3Ug0UrG9nSoPElgsqhhiTM4-aJa8KQWz2dA3lJPGbCmY4aHW0s" alt="دکتر سارا محمدی" class="w-20 h-20 rounded-full object-cover border-2 border-matte-gold shrink-0">
+        <div class="flex flex-col gap-1">
+          <h1 class="font-display text-display-lg-mobile text-light-on-primary">دکتر سارا محمدی</h1>
+          <p class="font-body text-body-md text-pale-green">سرپرست طراحی محصول • ۱۲ سال سابقه</p>
+        </div>
+      </div>
+      <button type="button" class="w-full py-3 rounded bg-light-secondary text-light-on-secondary font-label text-label-lg">ارسال پیام به مدرس</button>
+    </section>
+
+    <!-- 3. About (Warm White) -->
+    <section class="bg-warm-white py-section-sm px-gutter-md flex flex-col gap-gutter-sm">
+      <h2 class="font-headline text-headline-sm text-navy">درباره مدرس</h2>
+      <p class="font-body text-body-md text-text-primary">هدایت تیم‌های طراحی محصول و آموزش پروژه‌محور دیزاین‌سیستم در فیگما.</p>
+    </section>
+
+    <!-- 4. Timeline (Pale Green) -->
+    <section class="bg-pale-green py-section-sm px-gutter-md flex flex-col gap-gutter-sm">
+      <h2 class="font-headline text-headline-sm text-navy">سوابق حرفه‌ای</h2>
+      <div class="bg-card-white border border-border-subtle rounded-md p-gutter-md">
+        <span class="font-label text-label-md text-jade-deep tabular-nums">۱۳۹۸ تاکنون</span>
+        <h3 class="font-title text-title-md text-navy">سرپرست طراحی محصول — گروه نوین</h3>
+      </div>
+      <div class="bg-card-white border border-border-subtle rounded-md p-gutter-md">
+        <span class="font-label text-label-md text-jade-deep tabular-nums">۱۳۹۲</span>
+        <h3 class="font-title text-title-md text-navy">دکتری تعامل انسان و رایانه</h3>
+      </div>
+    </section>
+
+    <!-- 5. Courses by Teacher (Warm White) -->
+    <section class="bg-warm-white py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-sm text-navy">دوره‌های مدرس (۹)</h2>
+      <article class="bg-card-white border border-border-subtle rounded-md overflow-hidden">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDz7m5M-Jv7FdNhgNJOj_1x3x0wFTMu0Rbxi2CIEku53UlkceYl37tgRGe4GO5VferbsdxuI558YVoK3ZnP37ZW4mN1Tsqqz6uwdnBs8TVEbuNNDT69TDNoBLgG_Bg7pVQiVrI0_-nnwo-TNsPSAbcy71hKFZx5nVWxGKNFY-GYyGXpPrSiCr-LwNFY5UqeXlD77AgEznXMS2zriH9a50lflufl5pvypDLdQs96OH_ZviM4R00meA" alt="اصول طراحی رابط کاربری" class="w-full h-36 object-cover">
+        <div class="p-gutter-md flex items-center justify-between">
+          <h3 class="font-title text-title-md text-navy">اصول طراحی رابط کاربری</h3>
+          <span class="font-title text-title-md text-navy tabular-nums">۲,۴۵۰,۰۰۰</span>
+        </div>
+      </article>
+    </section>
+
+    <!-- 6. Upcoming Classes (Pale Green) -->
+    <section class="bg-pale-green py-section-sm px-gutter-md flex flex-col gap-gutter-sm">
+      <h2 class="font-headline text-headline-sm text-navy">کلاس‌های پیش‌رو</h2>
+      <div class="bg-card-white border border-border-subtle rounded-md p-gutter-md flex items-center justify-between">
+        <div>
+          <span class="font-label text-label-md text-jade-deep tabular-nums">۱۸ آذر ۱۴۰۵</span>
+          <h3 class="font-title text-title-md text-navy">کارگاه توکن‌های طراحی</h3>
+        </div>
+        <button type="button" class="px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-md">رزرو</button>
+      </div>
+    </section>
+
+    <!-- 7. Reviews & 8. Similar Teachers -->
+    <section class="bg-warm-white py-section-sm px-gutter-md flex flex-col gap-gutter-sm">
+      <h2 class="font-headline text-headline-sm text-navy">دیدگاه دانشجویان</h2>
+      <div class="bg-card-white border border-border-subtle rounded-md p-gutter-md">
+        <span class="font-title text-title-md text-navy">نیما شریفی</span>
+        <p class="font-body text-body-md text-text-primary mt-1">تسلط بالا به مباحث عملی و بازخوردهای دقیق روی پروژه.</p>
+      </div>
+    </section>
+
+    <section class="bg-pale-green py-section-sm px-gutter-md flex flex-col gap-gutter-sm">
+      <h2 class="font-headline text-headline-sm text-navy">اساتید هم‌حوزه</h2>
+      <a href="#" class="bg-card-white border border-border-subtle rounded-md p-gutter-md flex items-center gap-gutter-md">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEc85XfWOBhPgFNyJBqczlioMeL5hCEvrVmmEMkPh6FfHYDIfDUT8IHw6NcLDvSCzgsA4fWQb_QdnmTTsGBYd7P0xqQP_smQTTSwIMlfsy4yIhqPafKQwTM2mpd0AJgj8eYi-ldEZp0Lzj7VLabKWhLmzqFeFUdYCqMT8muJeSjhIuXuQAbtvfj50fAqFWIJGG8v0E0-_gOANDV7P1An1ibv_236chqDioB49hY-6YvASE4W6t2llZ" alt="مریم حسینی" class="w-12 h-12 rounded-full object-cover">
+        <div><h3 class="font-title text-title-md text-navy">مریم حسینی</h3><span class="font-body text-body-md text-light-on-surface-variant">پژوهش تجربه کاربری</span></div>
+      </a>
+    </section>
+  </main>
+
+  <!-- 9. Footer -->
+  <footer class="bg-navy text-light-on-primary py-gutter-xl px-gutter-md flex flex-col gap-gutter-md">
+    <span class="font-title text-title-md text-light-on-primary">آکادمی نوین</span>
+    <p class="font-label text-label-md text-pale-green">© ۱۴۰۵ آکادمی نوین. تمامی حقوق محفوظ است.</p>
+  </footer>
+
+
+</body></html>

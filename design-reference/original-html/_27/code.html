@@ -1,0 +1,265 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ورود به حساب — آکادمی نوین</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#263B50',
+        'jade': '#3F8878',
+        'jade-deep': '#2C6B5D',
+        'warm-white': '#F7F8F6',
+        'pale-green': '#E9EFED',
+        'matte-gold': '#D9A65A',
+        'text-primary': '#303A40',
+        'text-secondary': '#7A8589',
+        'border-subtle': '#E5E9E7',
+        'card-white': '#FFFFFF',
+        'jade-tint': '#E3F0EC',
+        'gold-tint': '#FAF2E4',
+        'light-primary': '#263B50',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#2C6B5D',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F8F6',
+        'light-on-surface': '#303A40',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#E9EFED',
+        'light-on-surface-variant': '#5A6569',
+        'light-outline': '#E5E9E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '26px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-white text-text-primary font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- 1. AUTH SHELL Header -->
+  <header class="bg-card-white border-b border-border-subtle">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-gutter-sm">
+        <span class="w-10 h-10 rounded bg-navy text-light-on-primary flex items-center justify-center"><span class="material-symbols-outlined text-[22px]">school</span></span>
+        <span class="font-title text-title-lg text-navy">آکادمی نوین</span>
+      </a>
+      <div class="flex items-center gap-gutter-lg">
+        <a href="#" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy flex items-center gap-1">
+          <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+          <span>بازگشت به سایت</span>
+        </a>
+        <a href="#" class="px-gutter-md py-2 rounded border border-navy text-navy hover:bg-pale-green font-label text-label-lg">ثبت‌نام</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. Split Content -->
+  <main class="flex-1 flex items-center py-section-sm">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg w-full grid grid-cols-12 gap-gutter-xl items-stretch">
+      <!-- Form Side (6 cols) -->
+      <div class="col-span-6 bg-card-white border border-border-subtle rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <!-- State Switcher -->
+          <div class="flex items-center gap-2 flex-wrap pb-gutter-sm border-b border-border-subtle">
+            <span class="font-label text-label-md text-light-on-surface-variant">نمایش وضعیت:</span>
+            <button type="button" data-state="default" class="state-btn px-2.5 py-1 rounded-full bg-navy text-light-on-primary font-label text-label-md">پیش‌فرض</button>
+            <button type="button" data-state="error" class="state-btn px-2.5 py-1 rounded-full bg-pale-green text-navy font-label text-label-md">خطای اعتبارسنجی</button>
+            <button type="button" data-state="loading" class="state-btn px-2.5 py-1 rounded-full bg-pale-green text-navy font-label text-label-md">در حال ورود</button>
+            <button type="button" data-state="disabled" class="state-btn px-2.5 py-1 rounded-full bg-pale-green text-navy font-label text-label-md">غیرفعال</button>
+            <button type="button" data-state="success" class="state-btn px-2.5 py-1 rounded-full bg-pale-green text-navy font-label text-label-md">موفق</button>
+          </div>
+
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg text-navy">ورود به حساب کاربری</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant">برای دسترسی به کلاس‌ها و دوره‌های خود وارد شوید.</p>
+          </div>
+
+          <!-- Error Banner -->
+          <div id="state-error" hidden class="bg-gold-tint border border-light-error text-light-error rounded p-3 flex items-center gap-2">
+            <span class="material-symbols-outlined text-[20px]">error</span>
+            <span class="font-label text-label-lg">شماره موبایل یا رمز عبور نادرست است. لطفاً دوباره بررسی کنید.</span>
+          </div>
+
+          <!-- Success Banner -->
+          <div id="state-success" hidden class="bg-jade-tint border border-jade-deep text-jade-deep rounded p-3 flex items-center gap-2">
+            <span class="material-symbols-outlined text-[20px]">check_circle</span>
+            <span class="font-label text-label-lg">ورود با موفقیت انجام شد. در حال انتقال به داشبورد...</span>
+          </div>
+
+          <form class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-1.5">
+              <label for="login-id" class="font-label text-label-lg text-navy">ایمیل یا شماره موبایل</label>
+              <input id="login-id" type="text" value="۰۹۱۲۳۴۵۶۷۸۹" class="w-full rounded bg-warm-white border border-border-subtle px-4 py-3 font-body text-body-md text-text-primary tabular-nums focus:border-jade-deep focus:ring-jade-deep">
+            </div>
+
+            <div class="flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <label for="login-pass" class="font-label text-label-lg text-navy">رمز عبور</label>
+                <a href="#" class="font-label text-label-md text-jade-deep hover:underline">فراموشی رمز عبور؟</a>
+              </div>
+              <div class="relative">
+                <input id="login-pass" type="password" value="••••••••••" class="w-full rounded bg-warm-white border border-border-subtle px-4 py-3 font-body text-body-md text-text-primary focus:border-jade-deep focus:ring-jade-deep">
+                <button type="button" id="toggle-pw" aria-label="نمایش رمز عبور" class="absolute left-3 top-1/2 -translate-y-1/2 text-light-on-surface-variant hover:text-navy">
+                  <span class="material-symbols-outlined text-[20px]">visibility</span>
+                </button>
+              </div>
+            </div>
+
+            <button id="submit-btn" type="submit" class="w-full py-3 rounded bg-jade-deep text-light-on-secondary hover:bg-navy font-label text-label-lg flex items-center justify-center gap-2">
+              <span id="submit-text">ورود به حساب</span>
+            </button>
+
+            <div class="relative flex items-center justify-center py-1">
+              <span class="border-t border-border-subtle w-full"></span>
+              <span class="bg-card-white px-3 font-label text-label-md text-light-on-surface-variant shrink-0">یا روش جایگزین</span>
+              <span class="border-t border-border-subtle w-full"></span>
+            </div>
+
+            <a href="#" class="w-full py-3 rounded bg-pale-green text-navy hover:bg-jade-tint font-label text-label-lg text-center">ورود سریع با رمز یک‌بارمصرف (پیامک)</a>
+          </form>
+        </div>
+
+        <!-- 4. Help link & support contact -->
+        <div class="pt-gutter-md border-t border-border-subtle flex items-center justify-between text-light-on-surface-variant">
+          <a href="#" class="font-label text-label-md text-jade-deep hover:underline">راهنمای ورود به حساب</a>
+          <span class="font-label text-label-md tabular-nums">پشتیبانی: ۰۲۱-۸۸۴۵۱۲۰۰</span>
+        </div>
+      </div>
+
+      <!-- Navy Brand Panel (6 cols) -->
+      <div class="col-span-6 bg-navy text-light-on-primary rounded-lg p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <span class="self-start px-3 py-1 rounded-full bg-matte-gold text-navy font-label text-label-md">پلتفرم آموزش آنلاین</span>
+          <h2 class="font-headline text-headline-lg text-light-on-primary">مسیر یادگیری منظم در کنار اساتید برتر کشور</h2>
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5MsqHoysgaVh4QxBE2Hu2nuLFy98VMb_W7v6uUxjIw95cz97LHyGejaMy70ZdpMIl_RmEWIqJw2JXrqOaYgpW65T645ovmxKln1_rE4VvoAR6uaiu33HKBTAyTv92TlC_SKFZjfFlo7DrU3zd20lpW9_w_mwZU6hQgSr1hVRsqF0mM-xW7IACdNeNjYc5a-oX8-I8dl63XJ7W3uLNfF-rhFiwEz1KTkUYWeoyxsxoWLFMIzEVzf0Beu-JiA" alt="محیط کلاس آنلاین آکادمی نوین" class="w-full h-56 object-cover rounded-md border border-light-on-primary/20">
+        </div>
+        <ul class="flex flex-col gap-gutter-sm">
+          <li class="flex items-center gap-gutter-sm font-body text-body-md text-pale-green">
+            <span class="material-symbols-outlined text-[20px] text-matte-gold">check_circle</span>
+            <span>دسترسی نامحدود به ویدیوها، جزوه‌ها و ضبط کلاس‌های زنده</span>
+          </li>
+          <li class="flex items-center gap-gutter-sm font-body text-body-md text-pale-green">
+            <span class="material-symbols-outlined text-[20px] text-matte-gold">check_circle</span>
+            <span>ارزیابی مستمر با آزمونک‌ها و بازخورد مستقیم مدرس</span>
+          </li>
+          <li class="flex items-center gap-gutter-sm font-body text-body-md text-pale-green">
+            <span class="material-symbols-outlined text-[20px] text-matte-gold">check_circle</span>
+            <span>صدور گواهینامه معتبر دوزبانه پس از اتمام دوره</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <!-- 5. Slim Footer -->
+  <footer class="bg-card-white border-t border-border-subtle py-4 px-gutter-lg">
+    <div class="max-w-[1200px] mx-auto flex items-center justify-between text-light-on-surface-variant">
+      <p class="font-label text-label-md">© ۱۴۰۵ آکادمی نوین</p>
+      <div class="flex items-center gap-gutter-lg">
+        <a href="#" class="font-label text-label-md hover:text-navy">قوانین و مقررات</a>
+        <a href="#" class="font-label text-label-md hover:text-navy">حریم خصوصی</a>
+        <a href="#" class="font-label text-label-md hover:text-navy">پشتیبانی</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const pwInput = document.getElementById('login-pass');
+    document.getElementById('toggle-pw').addEventListener('click', () => {
+      pwInput.type = pwInput.type === 'password' ? 'text' : 'password';
+    });
+
+    const stateBtns = document.querySelectorAll('.state-btn');
+    const errBox = document.getElementById('state-error');
+    const sucBox = document.getElementById('state-success');
+    const submitBtn = document.getElementById('submit-btn');
+    const submitText = document.getElementById('submit-text');
+
+    stateBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        stateBtns.forEach(b => b.className = 'state-btn px-2.5 py-1 rounded-full bg-pale-green text-navy font-label text-label-md');
+        btn.className = 'state-btn px-2.5 py-1 rounded-full bg-navy text-light-on-primary font-label text-label-md';
+        const s = btn.dataset.state;
+        errBox.hidden = s !== 'error';
+        sucBox.hidden = s !== 'success';
+        submitBtn.disabled = (s === 'disabled' || s === 'loading');
+        if (s === 'loading') {
+          submitBtn.className = 'w-full py-3 rounded bg-jade-deep/70 text-light-on-secondary font-label text-label-lg flex items-center justify-center gap-2 cursor-wait';
+          submitText.textContent = 'در حال بررسی اطلاعات...';
+        } else if (s === 'disabled') {
+          submitBtn.className = 'w-full py-3 rounded bg-border-subtle text-light-on-surface-variant font-label text-label-lg flex items-center justify-center gap-2 cursor-not-allowed';
+          submitText.textContent = 'ورود به حساب';
+        } else {
+          submitBtn.className = 'w-full py-3 rounded bg-jade-deep text-light-on-secondary hover:bg-navy font-label text-label-lg flex items-center justify-center gap-2';
+          submitText.textContent = 'ورود به حساب';
+        }
+      });
+    });
+  </script>
+
+
+</body></html>

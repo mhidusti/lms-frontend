@@ -1,0 +1,624 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اصول طراحی رابط کاربری و دیزاین‌سیستم — آکادمی نوین</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#263B50',
+        'jade': '#3F8878',
+        'jade-deep': '#2C6B5D',
+        'warm-white': '#F7F8F6',
+        'pale-green': '#E9EFED',
+        'matte-gold': '#D9A65A',
+        'text-primary': '#303A40',
+        'text-secondary': '#7A8589',
+        'border-subtle': '#E5E9E7',
+        'card-white': '#FFFFFF',
+        'jade-tint': '#E3F0EC',
+        'gold-tint': '#FAF2E4',
+        'light-primary': '#263B50',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#2C6B5D',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F8F6',
+        'light-on-surface': '#303A40',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#E9EFED',
+        'light-on-surface-variant': '#5A6569',
+        'light-outline': '#E5E9E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '26px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-white text-text-primary font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- 1. PUBLIC SHELL: Announcement Bar + Sticky Header -->
+  <div class="bg-jade-deep text-light-on-secondary py-2 px-gutter-lg">
+    <div class="max-w-[1200px] mx-auto flex items-center justify-center gap-gutter-sm text-center">
+      <span class="px-2 py-0.5 rounded-full bg-matte-gold text-navy font-label text-label-md">جدید</span>
+      <p data-design-text-token="label-lg" class="font-label text-label-lg">ثبت‌نام ترم زمستان ۱۴۰۵ با ۲۰٪ تخفیف ویژه تا ۲۵ آذر آغاز شد</p>
+      <a href="#enrollment-card" class="underline font-label text-label-lg hover:text-gold-tint">مشاهده دوره‌ها</a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-card-white border-b border-border-subtle">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-xl">
+        <a href="#" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-10 h-10 rounded bg-navy text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]">school</span>
+          </span>
+          <span data-design-text-token="title-lg" class="font-title text-title-lg text-navy">آکادمی نوین</span>
+        </a>
+        <nav class="flex items-center gap-gutter-lg" aria-label="منوی اصلی">
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">صفحه اصلی</a>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-jade-deep border-b-2 border-jade-deep py-1">دوره‌ها</a>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">دسته‌بندی‌ها</a>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">مسیرهای یادگیری</a>
+          <a href="#" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">اساتید</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <button type="button" aria-label="جست‌وجو" class="w-10 h-10 rounded-full border border-border-subtle text-navy hover:bg-pale-green flex items-center justify-center transition-colors">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </button>
+        <a href="#enrollment-card" class="inline-flex items-center justify-center px-gutter-lg py-2.5 rounded bg-navy text-light-on-primary hover:bg-jade-deep transition-colors">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">ورود / ثبت‌نام</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 2. Navy Hero: Breadcrumb, Title, Summary, Teacher, Level, Duration, Intro Video -->
+    <section class="bg-navy text-light-on-primary py-section-sm">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-7 flex flex-col gap-gutter-md">
+          <nav aria-label="مسیر صفحه" class="flex items-center gap-gutter-sm text-pale-green">
+            <a href="#" data-design-text-token="label-md" class="font-label text-label-md hover:underline">خانه</a>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+            <a href="#" data-design-text-token="label-md" class="font-label text-label-md hover:underline">دوره‌ها</a>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+            <a href="#" data-design-text-token="label-md" class="font-label text-label-md hover:underline">طراحی محصول</a>
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-matte-gold">طراحی رابط کاربری و دیزاین‌سیستم</span>
+          </nav>
+
+          <h1 data-design-text-token="display-lg" class="font-display text-display-lg text-light-on-primary">اصول طراحی رابط کاربری و دیزاین‌سیستم</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-pale-green">از مبانی سلسله‌مراتب بصری و تایپوگرافی فارسی تا ساخت یک دیزاین‌سیستم کامل با توکن‌ها و کامپوننت‌های مقیاس‌پذیر در فیگما.</p>
+
+          <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMoXUvukUs7JCVPauNW1zpyXAV7OxSKnmBRXV7AZD2EcVB77kVaNrXVySKzm9goxTwdIbNxCLezMhSK9F3jL8qxNey6kateP2Uf07JxRknUypi1cD1e_iWL0L8IMvXc40VfDnXuYpoVo8TOqkltccCtwNqFY0BDqfCXmsdrAyX9VsyMufimYr3vZ1UpwOooC3Ug0UrG9nSoPElgsqhhiTM4-aJa8KQWz2dA3lJPGbCmY4aHW0s" alt="دکتر سارا محمدی" class="w-9 h-9 rounded-full object-cover border border-light-on-primary/30">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-pale-green">مدرس دوره</span>
+                <span class="font-label text-label-lg text-light-on-primary">دکتر سارا محمدی</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-xs text-pale-green">
+              <span class="material-symbols-outlined text-[20px] text-matte-gold">signal_cellular_alt</span>
+              <span class="font-label text-label-lg text-light-on-primary">سطح: متوسط و کاربردی</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs text-pale-green">
+              <span class="material-symbols-outlined text-[20px] text-matte-gold">schedule</span>
+              <span class="font-label text-label-lg text-light-on-primary tabular-nums">۲۴ جلسه • ۳۶ ساعت</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Intro Video Card -->
+        <div class="col-span-5">
+          <div class="relative rounded-md overflow-hidden border border-light-on-primary/20 bg-navy">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDz7m5M-Jv7FdNhgNJOj_1x3x0wFTMu0Rbxi2CIEku53UlkceYl37tgRGe4GO5VferbsdxuI558YVoK3ZnP37ZW4mN1Tsqqz6uwdnBs8TVEbuNNDT69TDNoBLgG_Bg7pVQiVrI0_-nnwo-TNsPSAbcy71hKFZx5nVWxGKNFY-GYyGXpPrSiCr-LwNFY5UqeXlD77AgEznXMS2zriH9a50lflufl5pvypDLdQs96OH_ZviM4R00meA" alt="ویدیوی معرفی دوره اصول طراحی رابط کاربری" class="w-full h-64 object-cover">
+            <div class="absolute inset-0 bg-navy/45 flex flex-col items-center justify-center gap-gutter-sm">
+              <button type="button" aria-label="پخش ویدیوی معرفی" class="w-16 h-16 rounded-full bg-card-white text-navy hover:bg-pale-green flex items-center justify-center transition-colors">
+                <span class="material-symbols-outlined text-[32px]" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+              </button>
+              <span class="px-3 py-1 rounded-full bg-navy/85 text-light-on-primary font-label text-label-md tabular-nums">پیش‌نمایش معرفی دوره (۰۳:۴۵)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Sticky Tabs -->
+    <div class="sticky top-20 z-30 bg-card-white border-b border-border-subtle">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex items-center gap-gutter-xl" role="tablist" aria-label="بخش‌های دوره">
+        <a href="#sec-intro" class="py-4 border-b-2 border-jade-deep font-label text-label-lg text-jade-deep">معرفی</a>
+        <a href="#sec-syllabus" class="py-4 border-b-2 border-transparent font-label text-label-lg text-light-on-surface-variant hover:text-navy">سرفصل‌ها</a>
+        <a href="#sec-teacher" class="py-4 border-b-2 border-transparent font-label text-label-lg text-light-on-surface-variant hover:text-navy">مدرس</a>
+        <a href="#sec-reviews" class="py-4 border-b-2 border-transparent font-label text-label-lg text-light-on-surface-variant hover:text-navy">نظرات (۱۲۸)</a>
+      </div>
+    </div>
+
+    <!-- 4. Two Columns: Content + Sticky Enrollment Card (Warm White) -->
+    <section id="sec-intro" class="bg-warm-white py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Main Content (8 cols) -->
+        <div class="col-span-8 flex flex-col gap-gutter-xl">
+          <!-- What you will learn -->
+          <div class="bg-card-white border border-border-subtle rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">در این دوره چه مهارت‌هایی می‌آموزید؟</h2>
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-jade-deep shrink-0 mt-0.5">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary">اصول چیدمان، شبکه ۱۲ ستونه و تایپوگرافی استاندارد فارسی</span>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-jade-deep shrink-0 mt-0.5">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary">ساخت توکن‌های رنگ، فاصله و متن با Variables در فیگما</span>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-jade-deep shrink-0 mt-0.5">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary">طراحی کیت کامپوننت‌های مقیاس‌پذیر با Auto Layout</span>
+              </div>
+              <div class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-[20px] text-jade-deep shrink-0 mt-0.5">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-text-primary">مستندسازی و تحویل حرفه‌ای طراحی به تیم برنامه‌نویسی</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Course Description -->
+          <div class="flex flex-col gap-gutter-md">
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">توضیحات تکمیلی دوره</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-text-primary">این دوره برای طراحانی تدوین شده است که می‌خواهند از طراحی صفحات پراکنده فراتر بروند و معماری یکپارچه رابط کاربری را در پروژه‌های واقعی پیاده‌سازی کنند. در طول ۸ هفته، یک محصول واقعی را از صفر طراحی و مستندسازی می‌کنید.</p>
+          </div>
+
+          <!-- Prerequisites -->
+          <div class="bg-pale-green border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-navy">پیش‌نیازهای شرکت در دوره</h3>
+            <ul class="flex flex-col gap-gutter-xs list-disc list-inside font-body text-body-md text-text-primary">
+              <li>آشنایی مقدماتی با محیط نرم‌افزار فیگما (Figma)</li>
+              <li>داشتن لپ‌تاپ یا سیستم شخصی برای انجام تمرین‌های هفتگی</li>
+              <li>انگیزه برای دریافت بازخورد و اصلاح مستمر پروژه‌ها</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Sticky Enrollment Card (4 cols) -->
+        <aside id="enrollment-card" class="col-span-4 sticky top-36 bg-card-white border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-full bg-gold-tint text-navy font-label text-label-md tabular-nums">۲۰٪ تخفیف ترم زمستان</span>
+            <button type="button" aria-label="افزودن به علاقه‌مندی‌ها" class="w-9 h-9 rounded-full border border-border-subtle text-navy hover:bg-pale-green flex items-center justify-center">
+              <span class="material-symbols-outlined text-[18px]">favorite_border</span>
+            </button>
+          </div>
+
+          <div class="flex items-baseline gap-gutter-sm">
+            <span data-design-text-token="headline-lg" class="font-headline text-headline-lg text-navy tabular-nums">۲,۴۵۰,۰۰۰ تومان</span>
+            <span class="font-body text-body-md text-light-on-surface-variant line-through tabular-nums">۳,۰۶۰,۰۰۰</span>
+          </div>
+
+          <button type="button" class="w-full py-3.5 px-gutter-lg rounded bg-light-secondary text-light-on-secondary hover:bg-navy transition-colors font-label text-label-lg">
+            ثبت‌نام در دوره
+          </button>
+
+          <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-border-subtle">
+            <h3 data-design-text-token="title-md" class="font-title text-title-md text-navy">این دوره شامل چیست؟</h3>
+            <div class="flex items-center gap-gutter-sm text-text-primary font-body text-body-md">
+              <span class="material-symbols-outlined text-[18px] text-jade-deep">ondemand_video</span>
+              <span class="tabular-nums">۲۴ جلسه ویدیویی (دسترسی همیشگی)</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm text-text-primary font-body text-body-md">
+              <span class="material-symbols-outlined text-[18px] text-jade-deep">assignment_turned_in</span>
+              <span>۶ پروژه عملی با بازخورد منتور</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm text-text-primary font-body text-body-md">
+              <span class="material-symbols-outlined text-[18px] text-jade-deep">workspace_premium</span>
+              <span>گواهینامه معتبر دوزبانه</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm text-text-primary font-body text-body-md">
+              <span class="material-symbols-outlined text-[18px] text-jade-deep">forum</span>
+              <span>گروه پرسش و پاسخ اختصاصی</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 5. Syllabus Accordion (Pale Green) -->
+    <section id="sec-syllabus" class="bg-pale-green py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">سرفصل‌های دوره</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-text-primary tabular-nums">۶ فصل آموزشی • ۲۴ جلسه • ۳۶ ساعت محتوای ویدیویی</p>
+          </div>
+          <button type="button" class="px-gutter-md py-2 rounded bg-card-white border border-border-subtle text-navy font-label text-label-lg hover:border-jade">باز کردن همه فصل‌ها</button>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <!-- Chapter 1 (Expanded) -->
+          <div class="bg-card-white border border-border-subtle rounded-md overflow-hidden">
+            <button type="button" onclick="toggleAccordion(&#39;chap-1&#39;)" class="w-full px-gutter-lg py-gutter-md flex items-center justify-between text-right bg-card-white hover:bg-warm-white">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-jade-deep">expand_more</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-navy">فصل اول: مبانی چیدمان، شبکه و تایپوگرافی</span>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۴ جلسه • ۵ ساعت</span>
+            </button>
+            <div id="chap-1" class="border-t border-border-subtle divide-y divide-border-subtle">
+              <div class="px-gutter-lg py-3 flex items-center justify-between">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-jade-deep">play_circle</span>
+                  <span class="font-body text-body-md text-text-primary">۱. معرفی مسیر طراحی محصول و استانداردهای رابط کاربری</span>
+                </div>
+                <div class="flex items-center gap-gutter-md">
+                  <span class="px-2.5 py-0.5 rounded-full bg-jade-tint text-jade-deep font-label text-label-md">پیش‌نمایش رایگان</span>
+                  <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۲۴:۱۵</span>
+                </div>
+              </div>
+              <div class="px-gutter-lg py-3 flex items-center justify-between">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant">lock</span>
+                  <span class="font-body text-body-md text-text-primary">۲. طراحی با شبکه ۱۲ ستونه و مقیاس ۸ پیکسلی</span>
+                </div>
+                <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۳۸:۱۰</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chapter 2 (Collapsed) -->
+          <div class="bg-card-white border border-border-subtle rounded-md overflow-hidden">
+            <button type="button" onclick="toggleAccordion(&#39;chap-2&#39;)" class="w-full px-gutter-lg py-gutter-md flex items-center justify-between text-right bg-card-white hover:bg-warm-white">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-navy">chevron_left</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-navy">فصل دوم: سیستم رنگ، کنتراست و دسترس‌پذیری</span>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۴ جلسه • ۶ ساعت</span>
+            </button>
+            <div id="chap-2" hidden class="border-t border-border-subtle px-gutter-lg py-3 font-body text-body-md text-text-primary">
+              طراحی پالت معنایی، نسبت کنتراست WCAG AA و تعریف حالت‌های روشن و تیره.
+            </div>
+          </div>
+
+          <!-- Chapter 3 (Collapsed) -->
+          <div class="bg-card-white border border-border-subtle rounded-md overflow-hidden">
+            <button type="button" onclick="toggleAccordion(&#39;chap-3&#39;)" class="w-full px-gutter-lg py-gutter-md flex items-center justify-between text-right bg-card-white hover:bg-warm-white">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-navy">chevron_left</span>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-navy">فصل سوم: معماری دیزاین‌سیستم و متغیرهای فیگما</span>
+              </div>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۵ جلسه • ۸ ساعت</span>
+            </button>
+            <div id="chap-3" hidden class="border-t border-border-subtle px-gutter-lg py-3 font-body text-body-md text-text-primary">
+              ساخت توکن‌های چندلایه، کامپوننت‌های چندوضعیتی و مستندسازی برای تیم فنی.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Class Schedule (Warm White) -->
+    <section class="bg-warm-white py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">برنامه برگزاری جلسات زنده و رفع اشکال</h2>
+          <span class="font-label text-label-lg text-jade-deep tabular-nums">ترم زمستان ۱۴۰۵</span>
+        </div>
+        <div class="grid grid-cols-4 gap-gutter-lg">
+          <div class="bg-card-white border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant">تاریخ شروع دوره</span>
+            <span class="font-title text-title-lg text-navy tabular-nums">۱۸ آذر ۱۴۰۵</span>
+          </div>
+          <div class="bg-card-white border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant">روزهای رفع اشکال</span>
+            <span class="font-title text-title-lg text-navy">یکشنبه و سه‌شنبه</span>
+          </div>
+          <div class="bg-card-white border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant">ساعت برگزاری</span>
+            <span class="font-title text-title-lg text-navy tabular-nums">۱۸:۰۰ تا ۲۰:۰۰</span>
+          </div>
+          <div class="bg-card-white border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-light-on-surface-variant">ظرفیت باقی‌مانده</span>
+            <span class="font-title text-title-lg text-jade-deep tabular-nums">۶ نفر از ۳۰ نفر</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Teacher Card with Profile Link (Pale Green) -->
+    <section id="sec-teacher" class="bg-pale-green py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="bg-card-white border border-border-subtle rounded-md p-gutter-xl flex items-center justify-between gap-gutter-xl">
+          <div class="flex items-center gap-gutter-lg">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMoXUvukUs7JCVPauNW1zpyXAV7OxSKnmBRXV7AZD2EcVB77kVaNrXVySKzm9goxTwdIbNxCLezMhSK9F3jL8qxNey6kateP2Uf07JxRknUypi1cD1e_iWL0L8IMvXc40VfDnXuYpoVo8TOqkltccCtwNqFY0BDqfCXmsdrAyX9VsyMufimYr3vZ1UpwOooC3Ug0UrG9nSoPElgsqhhiTM4-aJa8KQWz2dA3lJPGbCmY4aHW0s" alt="دکتر سارا محمدی" class="w-24 h-24 rounded-full object-cover border border-border-subtle shrink-0">
+            <div class="flex flex-col gap-gutter-xs max-w-2xl">
+              <span class="font-label text-label-md text-jade-deep">مدرس دوره</span>
+              <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-navy">دکتر سارا محمدی</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-text-primary">سرپرست طراحی محصول با ۱۲ سال سابقه هدایت تیم‌های طراحی و راه‌اندازی دیزاین‌سیستم در پلتفرم‌های بزرگ مالی و آموزشی.</p>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums pt-1">۹ دوره منتشرشده • ۱,۸۴۰ دانشجو • امتیاز ۴.۹</span>
+            </div>
+          </div>
+          <a href="#" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-2.5 rounded border border-border-subtle text-navy hover:bg-pale-green font-label text-label-lg shrink-0">
+            <span>مشاهده پروفایل مدرس</span>
+            <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Certificate Preview (Warm White) -->
+    <section class="bg-warm-white py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-12 gap-gutter-xl items-center">
+        <div class="col-span-6 flex flex-col gap-gutter-md">
+          <span class="inline-flex items-center gap-1.5 self-start px-3 py-1 rounded-full bg-gold-tint text-navy font-label text-label-md">
+            <span class="w-2 h-2 rounded-full bg-matte-gold"></span>
+            گواهینامه معتبر
+          </span>
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">گواهینامه رسمی پایان دوره با کد رهگیری</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-text-primary">پس از تکمیل تمرین‌ها و تایید پروژه نهایی توسط منتور، گواهینامه دوزبانه آکادمی نوین با قابلیت استعلام آنلاین در پروفایل شما صادر می‌شود.</p>
+        </div>
+        <div class="col-span-6">
+          <div class="bg-card-white border-2 border-navy rounded-md p-gutter-xl flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between pb-gutter-sm border-b border-border-subtle">
+              <span class="font-title text-title-md text-navy">گواهینامه پایان دوره تخصصی</span>
+              <span class="material-symbols-outlined text-[28px] text-matte-gold">verified</span>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant">بدین‌وسیله گواهی می‌شود که</p>
+            <p class="font-headline text-headline-sm text-navy">نام و نام خانوادگی دانشجو</p>
+            <p class="font-body text-body-md text-text-primary">دوره «اصول طراحی رابط کاربری و دیزاین‌سیستم» را با موفقیت به پایان رسانده است.</p>
+            <div class="flex items-center justify-between pt-gutter-md border-t border-border-subtle font-label text-label-md text-light-on-surface-variant tabular-nums">
+              <span>تاریخ صدور: ۱۵ بهمن ۱۴۰۵</span>
+              <span>کد استعلام: NV-۱۴۰۵-۸۹۲</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Reviews Area: Sample Layout & Empty State (Pale Green) -->
+    <section id="sec-reviews" class="bg-pale-green py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+          <div>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">دیدگاه دانشجویان</h2>
+            <p class="font-body text-body-md text-text-primary tabular-nums">میانگین امتیاز ۴.۹ از ۵ بر اساس ۱۲۸ دیدگاه ثبت‌شده</p>
+          </div>
+          <div class="inline-flex items-center rounded bg-card-white p-1 border border-border-subtle">
+            <button type="button" onclick="setReviewState(&#39;sample&#39;)" id="btn-rev-sample" class="px-3 py-1 rounded font-label text-label-md bg-navy text-light-on-primary">نمونه دیدگاه‌ها</button>
+            <button type="button" onclick="setReviewState(&#39;empty&#39;)" id="btn-rev-empty" class="px-3 py-1 rounded font-label text-label-md text-light-on-surface-variant">حالت بدون دیدگاه</button>
+          </div>
+        </div>
+
+        <div id="rev-sample" class="grid grid-cols-2 gap-gutter-lg">
+          <article class="bg-card-white border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-title text-title-md text-navy">نیما شریفی</span>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۱۲ آذر ۱۴۰۵</span>
+            </div>
+            <div class="flex items-center gap-1 text-matte-gold">
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            </div>
+            <p class="font-body text-body-md text-text-primary">ساختار فصل دیزاین‌سیستم و بازخوردهای دقیق منتور روی پروژه فیگما، دید من را به طراحی محصول کاملاً تغییر داد.</p>
+          </article>
+
+          <article class="bg-card-white border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-title text-title-md text-navy">الهام کاظمی</span>
+              <span class="font-label text-label-md text-light-on-surface-variant tabular-nums">۴ آذر ۱۴۰۵</span>
+            </div>
+            <div class="flex items-center gap-1 text-matte-gold">
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: &#39;FILL&#39; 1;">star</span>
+            </div>
+            <p class="font-body text-body-md text-text-primary">تمرین‌های هفتگی کاملاً کاربردی هستند و به راحتی می‌توان از آن‌ها در پورتفولیوی کاری استفاده کرد.</p>
+          </article>
+        </div>
+
+        <div id="rev-empty" hidden class="bg-card-white border border-border-subtle rounded-md p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[36px] text-light-on-surface-variant">rate_review</span>
+          <h3 class="font-title text-title-lg text-navy">هنوز دیدگاهی برای این دوره ثبت نشده است</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant">پس از ثبت‌نام و مشاهده جلسات، اولین نفری باشید که تجربه خود را با دیگران به اشتراک می‌گذارد.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Course FAQ (Warm White) -->
+    <section class="bg-warm-white py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">پرسش‌های متداول دوره</h2>
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="bg-card-white border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-navy">دسترسی به ویدیوها تا چه زمانی فعال است؟</h3>
+            <p class="font-body text-body-md text-text-primary">دسترسی شما به تمام جلسات ضبط‌شده و به‌روزرسانی‌های آینده این دوره همیشگی خواهد بود.</p>
+          </div>
+          <div class="bg-card-white border border-border-subtle rounded-md p-gutter-lg flex flex-col gap-gutter-xs">
+            <h3 class="font-title text-title-md text-navy">در صورت انصراف، امکان بازگشت وجه وجود دارد؟</h3>
+            <p class="font-body text-body-md text-text-primary">بله، تا ۷ روز پس از شروع دوره در صورت عدم رضایت می‌توانید درخواست بازگشت کامل وجه را ثبت کنید.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Related Courses (Pale Green) -->
+    <section class="bg-pale-green py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-navy">دوره‌های مرتبط</h2>
+          <a href="#" class="font-label text-label-lg text-jade-deep hover:underline">مشاهده همه دوره‌ها</a>
+        </div>
+        <div class="grid grid-cols-3 gap-gutter-lg items-stretch">
+          <article class="flex flex-col bg-card-white rounded-md border border-border-subtle overflow-hidden h-full">
+            <div class="h-40 bg-pale-green">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQsHpXOYlKvBQbRvaLONYY-oyKHDdFtwElyhQsMHV0n4o1ZtriWX9xKFyJcMMWmvKIICJDkTPVkeD4HWTXFzyO7CslG5IOVOU2XFjaQ1CtsItbwN9JWeeC6nNUoMLDuXe-UAwZRfQRS89ur74on5oAHCgH5hHYLmTlze5_Y__9zN3AviY0N9aoG9d4Bkkr8jSIq_Ecja5v9JziuEdsSQ14ka4VsLikhO7wS-65vxIjj74B0BwAjtfaJ-KoD-x_" alt="مدیریت محصول از ایده تا رشد" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <span class="font-label text-label-md text-jade-deep">مدیریت محصول</span>
+              <h3 class="font-title text-title-md text-navy">مدیریت محصول از ایده تا رشد</h3>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-border-subtle mt-auto">
+                <span class="font-body text-body-md text-light-on-surface-variant">مریم حسینی</span>
+                <span class="font-title text-title-md text-navy tabular-nums">۲,۶۰۰,۰۰۰ تومان</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col bg-card-white rounded-md border border-border-subtle overflow-hidden h-full">
+            <div class="h-40 bg-pale-green">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOSd0CR1KpiE53qdpNUyps27wGejzz-rmfSyOZQ8Lj6gHfdG3M50cHylAF7_io-50k_GonSX5195GPcc4bp2xusEwCYzL7hkN-Lo7NFAR3-GMyd9t1zfsP8U0joIT4I0JsxrKugExhTYq-ug8d6YVfpBxwlSEH8a6b4S2IKDw2uOsNTd1skzRaPSvXkOMdIoJtSdQPI3_YlUMpR3e9oQxSUPHPr4e2rwS0yR-mLXfMNW4mIqfTgw" alt="معماری فرانت‌اند با ریکت" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <span class="font-label text-label-md text-jade-deep">برنامه‌نویسی وب</span>
+              <h3 class="font-title text-title-md text-navy">معماری فرانت‌اند با ریکت و تایپ‌اسکریپت</h3>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-border-subtle mt-auto">
+                <span class="font-body text-body-md text-light-on-surface-variant">امیرحسین کریمی</span>
+                <span class="font-title text-title-md text-navy tabular-nums">۲,۹۰۰,۰۰۰ تومان</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="flex flex-col bg-card-white rounded-md border border-border-subtle overflow-hidden h-full">
+            <div class="h-40 bg-pale-green">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAc9roB5bQpu9pObrmT8hymD5M5BUeX8ZlangYs9VDIeGVu0MzxYwnKBXpwBF16gz1_Q_oioEmKdMRJe0cbgTTd8kHMuSi1Id20hw4SAB9z5isxe7OhGO6EoInoU8Huv62V7tgPh3rc5nPWQqg2zRI1h3hjfWjZzOxXOkEqz4y0AxliFEt6_k72xRLkeuhrOJjz2Tfhvsb8OivNf3K_K8KA0MyvDWfb9LdlhcmXTxzR2Yx-Qfd5tNCvMyJce5GjY16KaVY" alt="استراتژی محتوا و رشد محصول" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+              <span class="font-label text-label-md text-jade-deep">بازاریابی دیجیتال</span>
+              <h3 class="font-title text-title-md text-navy">استراتژی محتوا و رشد محصول دیجیتال</h3>
+              <div class="flex items-center justify-between pt-gutter-sm border-t border-border-subtle mt-auto">
+                <span class="font-body text-body-md text-light-on-surface-variant">مریم حسینی</span>
+                <span class="font-title text-title-md text-jade-deep">رایگان</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 12. PUBLIC SHELL: Navy Footer -->
+  <footer class="bg-navy text-light-on-primary pt-section-sm pb-gutter-xl">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-12 gap-gutter-lg pb-gutter-xl border-b border-light-on-primary/15">
+        <div class="col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded bg-jade-deep text-light-on-secondary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]">school</span>
+            </span>
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary">آکادمی نوین</span>
+          </div>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-pale-green max-w-xs">پلتفرم آموزش تخصصی مهارت‌های دیجیتال و فناوری با تمرکز بر یادگیری پروژه‌محور.</p>
+        </div>
+        <div class="col-span-2 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary mb-1">دسترسی سریع</h3>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">دوره‌های تخصصی</a>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">مسیرهای یادگیری</a>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">اساتید آکادمی</a>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary mb-1">دسته‌بندی‌های محبوب</h3>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">طراحی محصول و UI/UX</a>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">برنامه‌نویسی وب</a>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">علم داده و هوش مصنوعی</a>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary mb-1">پشتیبانی و تماس</h3>
+          <p class="font-body text-body-md text-pale-green tabular-nums">تلفن: ۰۲۱-۸۸۴۵۱۲۰۰</p>
+          <p class="font-body text-body-md text-pale-green">شنبه تا چهارشنبه، ۹ تا ۱۸</p>
+        </div>
+      </div>
+      <div class="flex items-center justify-between text-pale-green">
+        <p class="font-label text-label-md">© ۱۴۰۵ آکادمی نوین. تمامی حقوق محفوظ است.</p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#" class="font-label text-label-md hover:underline">قوانین و مقررات</a>
+          <a href="#" class="font-label text-label-md hover:underline">حریم خصوصی</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleAccordion(id) {
+      var el = document.getElementById(id);
+      el.hidden = !el.hidden;
+    }
+    function setReviewState(state) {
+      document.getElementById('rev-sample').hidden = state !== 'sample';
+      document.getElementById('rev-empty').hidden = state !== 'empty';
+      document.getElementById('btn-rev-sample').className = state === 'sample'
+        ? 'px-3 py-1 rounded font-label text-label-md bg-navy text-light-on-primary'
+        : 'px-3 py-1 rounded font-label text-label-md text-light-on-surface-variant';
+      document.getElementById('btn-rev-empty').className = state === 'empty'
+        ? 'px-3 py-1 rounded font-label text-label-md bg-navy text-light-on-primary'
+        : 'px-3 py-1 rounded font-label text-label-md text-light-on-surface-variant';
+    }
+  </script>
+
+
+</body></html>

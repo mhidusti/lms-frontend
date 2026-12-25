@@ -1,0 +1,275 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>آکادمی نوین (موبایل) — پلتفرم کلاس آنلاین</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#263B50',
+        'jade': '#3F8878',
+        'jade-deep': '#2C6B5D',
+        'warm-white': '#F7F8F6',
+        'pale-green': '#E9EFED',
+        'matte-gold': '#D9A65A',
+        'text-primary': '#303A40',
+        'text-secondary': '#7A8589',
+        'border-subtle': '#E5E9E7',
+        'card-white': '#FFFFFF',
+        'jade-tint': '#E3F0EC',
+        'gold-tint': '#FAF2E4',
+        'light-primary': '#263B50',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#2C6B5D',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F8F6',
+        'light-on-surface': '#303A40',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#E9EFED',
+        'light-on-surface-variant': '#5A6569',
+        'light-outline': '#E5E9E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '26px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-warm-white text-text-primary font-body min-h-[884px] flex flex-col pb-20" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <!-- 1. Slim Announcement Bar -->
+  <div class="bg-jade-deep text-light-on-secondary py-2 px-gutter-md text-center">
+    <p class="font-label text-label-md">تخفیف ویژه ترم زمستان ۱۴۰۵ برای مدارس و آموزشگاه‌ها</p>
+  </div>
+
+  <!-- 2. Sticky Header with Hamburger Menu -->
+  <header class="sticky top-0 z-40 bg-card-white border-b border-border-subtle">
+    <div class="px-gutter-md h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-gutter-sm">
+        <span class="w-9 h-9 rounded-md bg-navy text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">school</span>
+        </span>
+        <span class="font-title text-title-md text-navy">آکادمی نوین</span>
+      </a>
+      <div class="flex items-center gap-gutter-sm">
+        <a href="#m-pricing" class="px-3 py-1.5 rounded bg-light-secondary text-light-on-secondary font-label text-label-md">ورود</a>
+        <button type="button" onclick="toggleMobileMenu(true)" aria-label="باز کردن منو" class="w-9 h-9 rounded border border-border-subtle text-navy flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 3. Navy Hero -->
+    <section class="bg-navy text-light-on-primary py-gutter-xl px-gutter-md flex flex-col gap-gutter-md">
+      <h1 class="font-display text-display-lg-mobile text-light-on-primary flex flex-col">
+        <span>کلاس آنلاین،</span>
+        <span class="text-matte-gold">ساده و هوشمند</span>
+      </h1>
+      <p class="font-body text-body-md text-pale-green">پلتفرم یکپارچه آموزش آنلاین برای اساتید، مدارس و دانشگاه‌ها؛ برگزاری کلاس زنده، آزمون و حضور و غیاب خودکار.</p>
+      <div class="flex items-center gap-gutter-sm">
+        <a href="#m-pricing" class="flex-1 py-3 rounded-md bg-light-secondary text-light-on-secondary text-center font-label text-label-lg">شروع رایگان</a>
+        <a href="#m-overview" class="flex-1 py-3 rounded-md border border-light-on-primary/30 text-light-on-primary text-center font-label text-label-lg">مشاهده دمو</a>
+      </div>
+      <div class="bg-card-white text-text-primary rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span class="font-title text-title-md text-navy">کلاس مبانی طراحی محصول</span>
+          <span class="px-2 py-0.5 rounded-full bg-jade-tint text-jade-deep font-label text-label-md">زنده</span>
+        </div>
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMoXUvukUs7JCVPauNW1zpyXAV7OxSKnmBRXV7AZD2EcVB77kVaNrXVySKzm9goxTwdIbNxCLezMhSK9F3jL8qxNey6kateP2Uf07JxRknUypi1cD1e_iWL0L8IMvXc40VfDnXuYpoVo8TOqkltccCtwNqFY0BDqfCXmsdrAyX9VsyMufimYr3vZ1UpwOooC3Ug0UrG9nSoPElgsqhhiTM4-aJa8KQWz2dA3lJPGbCmY4aHW0s" alt="مدرس کلاس" class="w-full h-36 object-cover rounded">
+      </div>
+    </section>
+
+    <!-- 4. Partner Logos (Warm White) -->
+    <section class="bg-warm-white border-b border-border-subtle py-gutter-lg px-gutter-md flex flex-col gap-gutter-sm">
+      <span class="font-label text-label-md text-light-on-surface-variant text-center">مورد اعتماد مدارس و دانشگاه‌ها</span>
+      <div class="flex items-center justify-center gap-gutter-sm">
+        <span class="w-11 h-11 rounded-full bg-card-white border border-border-subtle flex items-center justify-center font-label text-label-md text-navy">دانشگاه</span>
+        <span class="w-11 h-11 rounded-full bg-card-white border border-border-subtle flex items-center justify-center font-label text-label-md text-navy">مدرسه</span>
+        <span class="w-11 h-11 rounded-full bg-card-white border border-border-subtle flex items-center justify-center font-label text-label-md text-navy">آموزشگاه</span>
+        <span class="w-11 h-11 rounded-full bg-card-white border border-border-subtle flex items-center justify-center font-label text-label-md text-navy">آکادمی</span>
+      </div>
+    </section>
+
+    <!-- 5. Overview (Pale Green) -->
+    <section id="m-overview" class="bg-pale-green py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-sm text-navy">کلاس و مدیریت آن در یک نگاه</h2>
+      <div class="bg-card-white border border-border-subtle rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5MsqHoysgaVh4QxBE2Hu2nuLFy98VMb_W7v6uUxjIw95cz97LHyGejaMy70ZdpMIl_RmEWIqJw2JXrqOaYgpW65T645ovmxKln1_rE4VvoAR6uaiu33HKBTAyTv92TlC_SKFZjfFlo7DrU3zd20lpW9_w_mwZU6hQgSr1hVRsqF0mM-xW7IACdNeNjYc5a-oX8-I8dl63XJ7W3uLNfF-rhFiwEz1KTkUYWeoyxsxoWLFMIzEVzf0Beu-JiA" alt="محیط کلاس آنلاین" class="w-full h-40 object-cover rounded">
+        <h3 class="font-title text-title-md text-navy">محیط کلاس بدون نیاز به نصب</h3>
+        <p class="font-body text-body-md text-text-primary">ورود مستقیم در مرورگر، صدای شفاف و کنترل دسترسی‌ها توسط مدرس.</p>
+      </div>
+    </section>
+
+    <!-- 6. Swipeable Mode Cards (Warm White) -->
+    <section class="bg-warm-white py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-sm text-navy">کلاس، آزمون و وبینار</h2>
+      <div class="flex gap-gutter-sm overflow-x-auto no-scrollbar pb-1">
+        <article class="w-64 shrink-0 bg-card-white border border-border-subtle rounded-md overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5MsqHoysgaVh4QxBE2Hu2nuLFy98VMb_W7v6uUxjIw95cz97LHyGejaMy70ZdpMIl_RmEWIqJw2JXrqOaYgpW65T645ovmxKln1_rE4VvoAR6uaiu33HKBTAyTv92TlC_SKFZjfFlo7DrU3zd20lpW9_w_mwZU6hQgSr1hVRsqF0mM-xW7IACdNeNjYc5a-oX8-I8dl63XJ7W3uLNfF-rhFiwEz1KTkUYWeoyxsxoWLFMIzEVzf0Beu-JiA" alt="کلاس آنلاین" class="w-full h-32 object-cover">
+          <div class="p-gutter-md">
+            <h3 class="font-title text-title-md text-navy">کلاس آنلاین تعاملی</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">تخته سفید، ضبط ابری و گروه‌بندی.</p>
+          </div>
+        </article>
+        <article class="w-64 shrink-0 bg-card-white border border-border-subtle rounded-md overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrArKYJOiwKCo_5UF06FKlcYGttipQtEnZaCsvQIX0i2uyJTiDZRnrIHlXEDpL9PjGG9DMvNzbzxK7dWsARzrh1M-42AuZlYcJwm4YU6Lm10JmqCyPvNtnUJWbt4ba2uFyN8L9v18Sz48Kz0QbLgRJGOijrxoksgR4rjqzvOsbT6fPgoD5HiPYjyhzGvYQ1rryLGwnqaLwlRLc_082iVbfBSuu2QgDLetqSTWndvZLRi0Q33DNVolC-FI3DE" alt="آزمون آنلاین" class="w-full h-32 object-cover">
+          <div class="p-gutter-md">
+            <h3 class="font-title text-title-md text-navy">آزمون آنلاین هوشمند</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">تصحیح خودکار و کارنامه تحلیلی.</p>
+          </div>
+        </article>
+        <article class="w-64 shrink-0 bg-card-white border border-border-subtle rounded-md overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYdGVvo1NIxT0RzXWm4biVx5EBL5I7Qjf2mdi4gILZkXNxV4rrW6Sae27sBYGN4TcAlAQdZUyjEKOXtictn2U_JoFOW_bAtRQPTTF8g31CtwVFFss8ji57X84k3V0ShWcuI3fUNxL9ug1GQsH6rDa_s2k3bYqBQCFH7B3AMurhkA2u6EmzR6Uh1MdexB_gW9uRpF9twtIsp5ivFlvD12BgEcDYjWave_nZdFy7wONoo0onCCvgAw" alt="وبینار" class="w-full h-32 object-cover">
+          <div class="p-gutter-md">
+            <h3 class="font-title text-title-md text-navy">وبینار و همایش</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant">صفحه ثبت‌نام و صدور گواهینامه.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Inside Classroom (Navy) -->
+    <section class="bg-navy text-light-on-primary py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-sm text-light-on-primary">ابزارهای داخل کلاس</h2>
+      <div class="grid grid-cols-2 gap-gutter-sm">
+        <div class="bg-light-on-primary/10 rounded p-3 font-label text-label-md">تخته سفید تعاملی</div>
+        <div class="bg-light-on-primary/10 rounded p-3 font-label text-label-md">اشتراک صفحه</div>
+        <div class="bg-light-on-primary/10 rounded p-3 font-label text-label-md">نظرسنجی زنده</div>
+        <div class="bg-light-on-primary/10 rounded p-3 font-label text-label-md">اتاقک‌های گروهی</div>
+      </div>
+    </section>
+
+    <!-- 8. Before & After + 9. Use Cases -->
+    <section class="bg-warm-white py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-sm text-navy">پیش و پس از کلاس</h2>
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="bg-card-white border border-border-subtle rounded-md p-gutter-md"><h3 class="font-title text-title-md text-navy">تکالیف و بازخورد</h3></div>
+        <div class="bg-card-white border border-border-subtle rounded-md p-gutter-md"><h3 class="font-title text-title-md text-navy">کارنامه و نمرات</h3></div>
+        <div class="bg-card-white border border-border-subtle rounded-md p-gutter-md"><h3 class="font-title text-title-md text-navy">آرشیو جلسات ضبط‌شده</h3></div>
+      </div>
+    </section>
+
+    <!-- 10. Pricing (Pale Green) -->
+    <section id="m-pricing" class="bg-pale-green py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-sm text-navy">تعرفه اشتراک</h2>
+      <div class="bg-card-white border border-border-subtle rounded-md p-gutter-md flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md text-jade-deep">۱۰۰ کاربر همزمان • ۱۲ ماهه</span>
+        <span class="font-headline text-headline-md text-navy tabular-nums">۲,۴۰۰,۰۰۰ تومان / ماه</span>
+        <button type="button" class="w-full py-3 rounded-md bg-light-secondary text-light-on-secondary font-label text-label-lg">شروع رایگان ۱۴ روزه</button>
+      </div>
+    </section>
+
+    <!-- 11. Steps + 12. FAQ + 13. Final CTA (Warm White) -->
+    <section class="bg-warm-white py-section-sm px-gutter-md flex flex-col gap-gutter-md">
+      <h2 class="font-headline text-headline-sm text-navy">کلاس بعدی‌تان را همین‌جا برگزار کنید</h2>
+      <p class="font-body text-body-md text-light-on-surface-variant">ساخت اولین کلاس آنلاین در کمتر از دو دقیقه.</p>
+      <a href="#m-pricing" class="w-full py-3 rounded-md bg-navy text-light-on-primary text-center font-label text-label-lg">شروع رایگان</a>
+    </section>
+  </main>
+
+  <!-- 14. Navy Footer -->
+  <footer class="bg-navy text-light-on-primary py-gutter-xl px-gutter-md flex flex-col gap-gutter-md">
+    <span class="font-title text-title-md text-light-on-primary">آکادمی نوین</span>
+    <p class="font-label text-label-md text-pale-green">© ۱۴۰۵ آکادمی نوین. تمامی حقوق محفوظ است.</p>
+  </footer>
+
+  <!-- Mobile Sticky Bottom CTA -->
+  <div class="fixed bottom-0 inset-x-0 z-40 bg-card-white border-t border-border-subtle px-gutter-md py-3">
+    <a href="#m-pricing" class="block w-full py-3 rounded-md bg-light-secondary text-light-on-secondary text-center font-label text-label-lg">شروع رایگان</a>
+  </div>
+
+  <!-- Mobile Hamburger Menu Drawer -->
+  <div id="mobile-menu" hidden class="fixed inset-0 z-50 bg-navy/50 flex justify-start">
+    <div class="w-72 bg-card-white h-full p-gutter-lg flex flex-col gap-gutter-lg">
+      <div class="flex items-center justify-between pb-gutter-sm border-b border-border-subtle">
+        <span class="font-title text-title-md text-navy">منوی آکادمی نوین</span>
+        <button type="button" onclick="toggleMobileMenu(false)" aria-label="بستن منو" class="w-8 h-8 rounded-full bg-warm-white text-navy flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]">close</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-gutter-md font-label text-label-lg text-navy">
+        <a href="#" onclick="toggleMobileMenu(false)">کلاس آنلاین</a>
+        <a href="#" onclick="toggleMobileMenu(false)">دوره‌ها</a>
+        <a href="#" onclick="toggleMobileMenu(false)">آزمون</a>
+        <a href="#" onclick="toggleMobileMenu(false)">وبینار</a>
+        <a href="#m-pricing" onclick="toggleMobileMenu(false)">تعرفه‌ها</a>
+        <a href="#" onclick="toggleMobileMenu(false)">درباره ما</a>
+      </nav>
+    </div>
+  </div>
+
+  <script>
+    function toggleMobileMenu(show) {
+      document.getElementById('mobile-menu').hidden = !show;
+    }
+  </script>
+
+
+</body></html>

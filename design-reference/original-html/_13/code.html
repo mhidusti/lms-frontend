@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اساتید و مدرسان — آکادمی نوین</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'navy': '#263B50',
+        'jade': '#3F8878',
+        'jade-deep': '#2C6B5D',
+        'warm-white': '#F7F8F6',
+        'pale-green': '#E9EFED',
+        'matte-gold': '#D9A65A',
+        'text-primary': '#303A40',
+        'text-secondary': '#7A8589',
+        'border-subtle': '#E5E9E7',
+        'card-white': '#FFFFFF',
+        'jade-tint': '#E3F0EC',
+        'gold-tint': '#FAF2E4',
+        'light-primary': '#263B50',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#2C6B5D',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#F7F8F6',
+        'light-on-surface': '#303A40',
+        'light-surface-container': '#FFFFFF',
+        'light-surface-container-low': '#E9EFED',
+        'light-on-surface-variant': '#5A6569',
+        'light-outline': '#E5E9E7',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '56px', fontWeight: '800' }],
+        'display-lg-mobile': ['28px', { lineHeight: '40px', fontWeight: '800' }],
+        'headline-lg': ['32px', { lineHeight: '44px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '36px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '30px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '28px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '26px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-warm-white text-text-primary font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- 1. PUBLIC SHELL: Announcement Bar + Sticky Header -->
+  <div class="bg-jade-deep text-light-on-secondary py-2 px-gutter-lg">
+    <div class="max-w-[1200px] mx-auto flex items-center justify-center gap-gutter-sm text-center">
+      <span class="px-2 py-0.5 rounded-full bg-matte-gold text-navy font-label text-label-md">جدید</span>
+      <p class="font-label text-label-lg">ثبت‌نام ترم زمستان ۱۴۰۵ با ۲۰٪ تخفیف ویژه تا ۲۵ آذر آغاز شد</p>
+      <a href="#teachers-grid" class="underline font-label text-label-lg hover:text-gold-tint">مشاهده اساتید</a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-card-white border-b border-border-subtle">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg h-20 flex items-center justify-between gap-gutter-lg">
+      <div class="flex items-center gap-gutter-xl">
+        <a href="#" class="flex items-center gap-gutter-sm shrink-0">
+          <span class="w-10 h-10 rounded bg-navy text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-[22px]">school</span>
+          </span>
+          <span class="font-title text-title-lg text-navy">آکادمی نوین</span>
+        </a>
+        <nav class="flex items-center gap-gutter-lg" aria-label="منوی اصلی">
+          <a href="#" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">صفحه اصلی</a>
+          <a href="#" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">دوره‌ها</a>
+          <a href="#" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">دسته‌بندی‌ها</a>
+          <a href="#" class="font-label text-label-lg text-light-on-surface-variant hover:text-navy transition-colors">مسیرهای یادگیری</a>
+          <a href="#" class="font-label text-label-lg text-jade-deep border-b-2 border-jade-deep py-1">اساتید</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <button type="button" aria-label="جست‌وجو" class="w-10 h-10 rounded-full border border-border-subtle text-navy hover:bg-pale-green flex items-center justify-center">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </button>
+        <a href="#become-teacher" class="px-gutter-lg py-2.5 rounded bg-navy text-light-on-primary hover:bg-jade-deep transition-colors font-label text-label-lg">ورود / ثبت‌نام</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- 2. Navy Hero with Title, Short Text, and Search -->
+    <section class="bg-navy text-light-on-primary py-section-sm">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-lg">
+        <nav aria-label="مسیر صفحه" class="flex items-center gap-gutter-sm text-pale-green">
+          <a href="#" class="font-label text-label-md hover:underline">خانه</a>
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">chevron_left</span>
+          <span class="font-label text-label-md text-matte-gold">اساتید آکادمی</span>
+        </nav>
+        <div class="flex flex-col gap-gutter-sm max-w-2xl">
+          <h1 class="font-display text-display-lg text-light-on-primary">اساتید و مدرسان آکادمی نوین</h1>
+          <p class="font-body text-body-lg text-pale-green">با متخصصان و مدرسان باسابقه صنعت و دانشگاه که تجربه واقعی پروژه‌ها را به کلاس می‌آورند آشنا شوید.</p>
+        </div>
+        <div class="max-w-xl w-full">
+          <label class="relative flex items-center w-full">
+            <span class="sr-only font-label text-label-md">جست‌وجوی مدرس</span>
+            <span aria-hidden="true" class="absolute right-4 text-light-on-surface-variant inline-flex items-center">
+              <span class="material-symbols-outlined text-[22px]">search</span>
+            </span>
+            <input type="search" placeholder="جست‌وجوی نام مدرس یا تخصص (مثلاً: سارا محمدی، فیگما، پایتون)..." class="w-full rounded-md border border-border-subtle bg-card-white pr-12 pl-4 py-3.5 text-body-lg text-text-primary placeholder:text-light-on-surface-variant focus:border-jade focus:ring-jade">
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Subject Filter Tabs (Warm White) -->
+    <section class="bg-warm-white border-b border-border-subtle py-gutter-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg flex items-center gap-gutter-sm overflow-x-auto" role="tablist" aria-label="فیلتر تخصصی اساتید">
+        <button type="button" onclick="filterTeachers(&#39;all&#39;, this)" class="ttab px-gutter-md py-2 rounded-full bg-navy text-light-on-primary font-label text-label-lg whitespace-nowrap">همه حوزه‌ها (۱۸)</button>
+        <button type="button" onclick="filterTeachers(&#39;design&#39;, this)" class="ttab px-gutter-md py-2 rounded-full bg-card-white border border-border-subtle text-navy hover:border-jade font-label text-label-lg whitespace-nowrap">طراحی محصول</button>
+        <button type="button" onclick="filterTeachers(&#39;dev&#39;, this)" class="ttab px-gutter-md py-2 rounded-full bg-card-white border border-border-subtle text-navy hover:border-jade font-label text-label-lg whitespace-nowrap">برنامه‌نویسی وب</button>
+        <button type="button" onclick="filterTeachers(&#39;data&#39;, this)" class="ttab px-gutter-md py-2 rounded-full bg-card-white border border-border-subtle text-navy hover:border-jade font-label text-label-lg whitespace-nowrap">علم داده و هوش مصنوعی</button>
+        <button type="button" onclick="filterTeachers(&#39;product&#39;, this)" class="ttab px-gutter-md py-2 rounded-full bg-card-white border border-border-subtle text-navy hover:border-jade font-label text-label-lg whitespace-nowrap">مدیریت محصول</button>
+      </div>
+    </section>
+
+    <!-- 4. Grid of Photo Cards (Warm White) -->
+    <section id="teachers-grid" class="bg-warm-white py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg grid grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Teacher 1 -->
+        <article class="teacher-card bg-card-white border border-border-subtle rounded-md overflow-hidden flex flex-col h-full" data-field="design">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMoXUvukUs7JCVPauNW1zpyXAV7OxSKnmBRXV7AZD2EcVB77kVaNrXVySKzm9goxTwdIbNxCLezMhSK9F3jL8qxNey6kateP2Uf07JxRknUypi1cD1e_iWL0L8IMvXc40VfDnXuYpoVo8TOqkltccCtwNqFY0BDqfCXmsdrAyX9VsyMufimYr3vZ1UpwOooC3Ug0UrG9nSoPElgsqhhiTM4-aJa8KQWz2dA3lJPGbCmY4aHW0s" alt="دکتر سارا محمدی" class="w-full h-64 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+            <span class="font-label text-label-md text-jade-deep">طراحی محصول و دیزاین‌سیستم</span>
+            <h2 class="font-title text-title-lg text-navy">دکتر سارا محمدی</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">۹ دوره فعال • ۱۲ سال سابقه تدریس</p>
+            <a href="#" class="mt-auto pt-gutter-md border-t border-border-subtle inline-flex items-center justify-between font-label text-label-lg text-navy hover:text-jade-deep">
+              <span>مشاهده پروفایل</span>
+              <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Teacher 2 -->
+        <article class="teacher-card bg-card-white border border-border-subtle rounded-md overflow-hidden flex flex-col h-full" data-field="dev">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4fq6q-z93-MI3iioJ4jaEv2KUSZl0Kb2LWlR-1DD4xTds5-tg1mg6WCCJkWx8DQDfnqIhes3IErar_wn_IlQuGUbILOyRdF9dUcdWfWv5x5RpY1X1hdabt9TMxp73hjPc1XB7CD2pc62_Hq_oeNa9UXR63N8wwfnDXkaPfRCTH5fQSVx29nEqJLmQ_WhRmuH9x2WcysRW3FIUUtn3AMO_PRCeQO7OMZzz9izkPi58U4jDTXSP" alt="امیرحسین کریمی" class="w-full h-64 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+            <span class="font-label text-label-md text-jade-deep">معماری فرانت‌اند و ریکت</span>
+            <h2 class="font-title text-title-lg text-navy">امیرحسین کریمی</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">۷ دوره فعال • ۱۰ سال سابقه تدریس</p>
+            <a href="#" class="mt-auto pt-gutter-md border-t border-border-subtle inline-flex items-center justify-between font-label text-label-lg text-navy hover:text-jade-deep">
+              <span>مشاهده پروفایل</span>
+              <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Teacher 3 -->
+        <article class="teacher-card bg-card-white border border-border-subtle rounded-md overflow-hidden flex flex-col h-full" data-field="product">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAEc85XfWOBhPgFNyJBqczlioMeL5hCEvrVmmEMkPh6FfHYDIfDUT8IHw6NcLDvSCzgsA4fWQb_QdnmTTsGBYd7P0xqQP_smQTTSwIMlfsy4yIhqPafKQwTM2mpd0AJgj8eYi-ldEZp0Lzj7VLabKWhLmzqFeFUdYCqMT8muJeSjhIuXuQAbtvfj50fAqFWIJGG8v0E0-_gOANDV7P1An1ibv_236chqDioB49hY-6YvASE4W6t2llZ" alt="مریم حسینی" class="w-full h-64 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+            <span class="font-label text-label-md text-jade-deep">مدیریت محصول و پژوهش کاربر</span>
+            <h2 class="font-title text-title-lg text-navy">مریم حسینی</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">۶ دوره فعال • ۸ سال سابقه تدریس</p>
+            <a href="#" class="mt-auto pt-gutter-md border-t border-border-subtle inline-flex items-center justify-between font-label text-label-lg text-navy hover:text-jade-deep">
+              <span>مشاهده پروفایل</span>
+              <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Teacher 4 -->
+        <article class="teacher-card bg-card-white border border-border-subtle rounded-md overflow-hidden flex flex-col h-full" data-field="data">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWIjD9uMbZLF-3ziZ_Jv_MNtzHEp8YtyZHHIe8eGWxxIXMRtY-2m-O93VwHG-Br3DYcFOhuSJbmKw9ZesG0kzoVxAtu0mkUM4QDzmZ28Dgawa3IaBsnKGBTnoIbumiljna1wKwNf3fRfeHwL9Xk5ynOb9JYAtTnlqGWibyDxyOlmKyG4ySErBXj_Q_rUVOm_vqUch5Ddqnw2mWCcJLVsnBbVef-9Mzop1Rm81xI8-RVRA0RtqY2n8bol2C" alt="کیانوش بهرامی" class="w-full h-64 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+            <span class="font-label text-label-md text-jade-deep">علم داده و یادگیری ماشین</span>
+            <h2 class="font-title text-title-lg text-navy">کیانوش بهرامی</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">۵ دوره فعال • ۹ سال سابقه تدریس</p>
+            <a href="#" class="mt-auto pt-gutter-md border-t border-border-subtle inline-flex items-center justify-between font-label text-label-lg text-navy hover:text-jade-deep">
+              <span>مشاهده پروفایل</span>
+              <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Teacher 5 -->
+        <article class="teacher-card bg-card-white border border-border-subtle rounded-md overflow-hidden flex flex-col h-full" data-field="dev">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAgyp2XM5Imz754XdMrL9B74ijRQIay-LAU9D7CwCIacubagISoYsxsIUXNY-u6dJPEheGKRALP7EoYW8RnkbLjvVJpfTlIFD0-sYK6l1HqUYJ9zS0rjejvnRqqoq-vNQHtkxIHMq2qagh0RaY-sM1IPf_Hy6C5t9gJ9mIAPdHqqGCOW-oRVDsSEuJyEjNIGl1qygUHYk2e0SdICA2jp5zkr1Zd3p5VsG83Emb7X0_DzOHNfFqHb4nkiA" alt="مهندس نرگس فرهادی" class="w-full h-64 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+            <span class="font-label text-label-md text-jade-deep">مهندسی نرم‌افزار و بک‌اند</span>
+            <h2 class="font-title text-title-lg text-navy">مهندس نرگس فرهادی</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">۴ دوره فعال • ۷ سال سابقه تدریس</p>
+            <a href="#" class="mt-auto pt-gutter-md border-t border-border-subtle inline-flex items-center justify-between font-label text-label-lg text-navy hover:text-jade-deep">
+              <span>مشاهده پروفایل</span>
+              <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Teacher 6 -->
+        <article class="teacher-card bg-card-white border border-border-subtle rounded-md overflow-hidden flex flex-col h-full" data-field="data">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0JMOCKqqTgPSjwP0vNxwtMAtJmz2r5_d_6o47ROv1nzZ54S7WBcW4CsKfR7znaXi870maFhit-KcT4kaTjCYoQ4Y6hUyV9qrOhmzV3IiwsEZaiHhAf3Ws7kegkwJDRgGbyV6IHio3vZD9uMijLlFWIMQ6zokXyFhbIah4LHFtDZEJnBulMlBrG59wPrjLQ77EzuoKHpcHSux_vJxfpiRLE6GCR8Q0Td9dluZbONbnjhoM03Bx" alt="دکتر رضا علوی" class="w-full h-64 object-cover">
+          <div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">
+            <span class="font-label text-label-md text-jade-deep">هوش مصنوعی و الگوریتم</span>
+            <h2 class="font-title text-title-lg text-navy">دکتر رضا علوی</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant tabular-nums">۸ دوره فعال • ۱۵ سال سابقه تدریس</p>
+            <a href="#" class="mt-auto pt-gutter-md border-t border-border-subtle inline-flex items-center justify-between font-label text-label-lg text-navy hover:text-jade-deep">
+              <span>مشاهده پروفایل</span>
+              <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 5. Featured Teacher Spotlight (Pale Green) -->
+    <section class="bg-pale-green py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="bg-card-white border border-border-subtle rounded-lg p-gutter-xl grid grid-cols-12 gap-gutter-xl items-center">
+          <div class="col-span-4">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMoXUvukUs7JCVPauNW1zpyXAV7OxSKnmBRXV7AZD2EcVB77kVaNrXVySKzm9goxTwdIbNxCLezMhSK9F3jL8qxNey6kateP2Uf07JxRknUypi1cD1e_iWL0L8IMvXc40VfDnXuYpoVo8TOqkltccCtwNqFY0BDqfCXmsdrAyX9VsyMufimYr3vZ1UpwOooC3Ug0UrG9nSoPElgsqhhiTM4-aJa8KQWz2dA3lJPGbCmY4aHW0s" alt="دکتر سارا محمدی" class="w-full h-72 object-cover rounded-md border border-border-subtle">
+          </div>
+          <div class="col-span-8 flex flex-col gap-gutter-md items-start">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-gold-tint text-navy font-label text-label-md">
+              <span class="w-2 h-2 rounded-full bg-matte-gold"></span>
+              مدرس برگزیده ترم پاییز ۱۴۰۵
+            </span>
+            <h2 class="font-headline text-headline-lg text-navy">دکتر سارا محمدی — سرپرست طراحی محصول</h2>
+            <p class="font-body text-body-lg text-text-primary">بیش از ۱۲ سال تجربه در طراحی سیستم‌های مالی و آموزشی؛ تمرکز بر آموزش پروژه‌محور، منتورینگ مستقیم و آماده‌سازی دانشجویان برای مصاحبه‌های تخصصی.</p>
+            <div class="flex items-center gap-gutter-lg pt-gutter-xs font-label text-label-lg text-jade-deep tabular-nums">
+              <span>۹ دوره منتشرشده</span>
+              <span>•</span>
+              <span>۱,۸۴۰ دانش‌پذیر</span>
+              <span>•</span>
+              <span>امتیاز ۴.۹ از ۵</span>
+            </div>
+            <a href="#" class="inline-flex items-center gap-gutter-sm px-gutter-xl py-3 rounded bg-light-secondary text-light-on-secondary hover:bg-navy transition-colors font-label text-label-lg">
+              <span>مشاهده پروفایل و دوره‌ها</span>
+              <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. "مدرس شوید" Call to Action (Warm White) -->
+    <section id="become-teacher" class="bg-warm-white py-section-lg">
+      <div class="max-w-[1200px] mx-auto px-gutter-lg">
+        <div class="bg-card-white border border-border-subtle rounded-lg p-gutter-xl flex items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-xl">
+            <h2 class="font-headline text-headline-md text-navy">تجربه خود را با هزاران دانش‌پذیر به اشتراک بگذارید</h2>
+            <p class="font-body text-body-lg text-light-on-surface-variant">اگر در حوزه تخصصی خود سابقه تدریس یا اجرای پروژه‌های واقعی دارید، به جمع اساتید آکادمی نوین بپیوندید.</p>
+          </div>
+          <button type="button" class="px-gutter-xl py-3.5 rounded bg-navy text-light-on-primary hover:bg-jade-deep transition-colors font-label text-label-lg shrink-0">مدرس شوید</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. PUBLIC SHELL: Navy Footer -->
+  <footer class="bg-navy text-light-on-primary pt-section-sm pb-gutter-xl">
+    <div class="max-w-[1200px] mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+      <div class="grid grid-cols-12 gap-gutter-lg pb-gutter-xl border-b border-light-on-primary/15">
+        <div class="col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-9 h-9 rounded bg-jade-deep text-light-on-secondary flex items-center justify-center">
+              <span class="material-symbols-outlined text-[20px]">school</span>
+            </span>
+            <span class="font-title text-title-lg text-light-on-primary">آکادمی نوین</span>
+          </div>
+          <p class="font-body text-body-md text-pale-green max-w-xs">پلتفرم آموزش تخصصی مهارت‌های دیجیتال و فناوری با تمرکز بر یادگیری پروژه‌محور.</p>
+        </div>
+        <div class="col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary mb-1">دسترسی سریع</h3>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">دوره‌های تخصصی</a>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">مسیرهای یادگیری</a>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">اساتید آکادمی</a>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary mb-1">دسته‌بندی‌های محبوب</h3>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">طراحی محصول و UI/UX</a>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">برنامه‌نویسی وب</a>
+          <a href="#" class="font-body text-body-md text-pale-green hover:underline">علم داده و هوش مصنوعی</a>
+        </div>
+        <div class="col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-title text-title-md text-light-on-primary mb-1">پشتیبانی و تماس</h3>
+          <p class="font-body text-body-md text-pale-green tabular-nums">تلفن: ۰۲۱-۸۸۴۵۱۲۰۰</p>
+          <p class="font-body text-body-md text-pale-green">شنبه تا چهارشنبه، ۹ تا ۱۸</p>
+        </div>
+      </div>
+      <div class="flex items-center justify-between text-pale-green">
+        <p class="font-label text-label-md">© ۱۴۰۵ آکادمی نوین. تمامی حقوق محفوظ است.</p>
+        <div class="flex items-center gap-gutter-lg">
+          <a href="#" class="font-label text-label-md hover:underline">قوانین و مقررات</a>
+          <a href="#" class="font-label text-label-md hover:underline">حریم خصوصی</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function filterTeachers(field, btn) {
+      document.querySelectorAll('.ttab').forEach(function(b) {
+        b.className = 'ttab px-gutter-md py-2 rounded-full bg-card-white border border-border-subtle text-navy hover:border-jade font-label text-label-lg whitespace-nowrap';
+      });
+      btn.className = 'ttab px-gutter-md py-2 rounded-full bg-navy text-light-on-primary font-label text-label-lg whitespace-nowrap';
+      document.querySelectorAll('.teacher-card').forEach(function(card) {
+        card.hidden = field !== 'all' && card.getAttribute('data-field') !== field;
+      });
+    }
+  </script>
+
+
+</body></html>
