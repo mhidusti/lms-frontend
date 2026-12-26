@@ -35,6 +35,13 @@
     ".next/types/**/*.ts"
   ],
   "exclude": [
-    "node_modules"
+    "node_modules",
+    "src/main.tsx",
+    "src/App.tsx",
+    "src/all-pages.tsx",
+    "src/pages",
+    "src/legacy-pages",
+    "vite.config.ts",
+    "dist"
   ]
 }

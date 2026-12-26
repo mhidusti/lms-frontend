@@ -45,3 +45,9 @@
 | AnnouncementsPage | src/components/communication/announcements/AnnouncementsPage.tsx | /student/announcements | تبدیل شده، تست‌نشده |
 | Interactions | src/components/shared/Interactions.tsx | همه | ورود/خروج و پیام فرم |
 | SiteHeader و اجزای آن (۷ فایل) | src/components/public/header/ | صفحات عمومی و دوره‌ها | پیاده‌سازی‌شده، تست‌نشده |
+# Shared additions
+
+- `src/components/shared/ui/Button.tsx` — primary, secondary, and ghost button variants.
+- `src/components/shared/ui/Input.tsx` — labeled input with inline error state.
+- `src/components/shared/ui/EmptyState.tsx` — reusable empty content state.
+- `src/data/demo.ts` — coordinated demo courses and student metrics.
