@@ -1,6 +1,6 @@
 import Responsive from '../lib/Responsive'
-import Desktop from './generated/P43'
-import Mobile from './generated/P44'
+import Desktop from './generated/RegisterEmailVerificationDesktopPage'
+import Mobile from './generated/RegisterEmailVerificationMobilePage'
 
 export default function Register4Page() {
   return <Responsive desktop={Desktop} mobile={Mobile} />

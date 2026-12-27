@@ -1,6 +1,6 @@
 import Responsive from '../lib/Responsive'
-import Desktop from './generated/P15'
-import Mobile from './generated/P16'
+import Desktop from './generated/TeacherProfileDesktopPage'
+import Mobile from './generated/TeacherProfileMobilePage'
 
 export default function TeacherProfilePage() {
   return <Responsive desktop={Desktop} mobile={Mobile} />

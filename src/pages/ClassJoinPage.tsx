@@ -1,6 +1,6 @@
 import Responsive from '../lib/Responsive'
-import Desktop from './generated/P56'
-import Mobile from './generated/P57'
+import Desktop from './generated/ClassWaitingRoomDesktopPage'
+import Mobile from './generated/ClassWaitingRoomMobilePage'
 
 export default function ClassJoinPage() {
   return <Responsive desktop={Desktop} mobile={Mobile} />

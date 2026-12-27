@@ -1,6 +1,6 @@
 import Responsive from '../lib/Responsive'
-import Desktop from './generated/P54'
-import Mobile from './generated/P55'
+import Desktop from './generated/CourseOverviewDesktopPage'
+import Mobile from './generated/CourseOverviewMobilePage'
 
 export default function CourseOverviewPage() {
   return <Responsive desktop={Desktop} mobile={Mobile} />

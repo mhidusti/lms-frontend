@@ -1,6 +1,6 @@
 import Responsive from '../lib/Responsive'
-import Desktop from './generated/P25'
-import Mobile from './generated/P26'
+import Desktop from './generated/SearchDesktopPage'
+import Mobile from './generated/SearchMobilePage'
 
 export default function SearchPage() {
   return <Responsive desktop={Desktop} mobile={Mobile} />

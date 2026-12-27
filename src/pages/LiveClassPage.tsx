@@ -1,6 +1,6 @@
 import Responsive from '../lib/Responsive'
-import Desktop from './generated/P62'
-import Mobile from './generated/P63'
+import Desktop from './generated/LiveClassDesktopPage'
+import Mobile from './generated/LiveClassMobilePage'
 
 export default function LiveClassPage() {
   return <Responsive desktop={Desktop} mobile={Mobile} />

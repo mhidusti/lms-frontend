@@ -1,6 +1,6 @@
 import Responsive from '../lib/Responsive'
-import Desktop from './generated/P33'
-import Mobile from './generated/P34'
+import Desktop from './generated/ResetPasswordDesktopPage'
+import Mobile from './generated/ResetPasswordMobilePage'
 
 export default function ResetPasswordPage() {
   return <Responsive desktop={Desktop} mobile={Mobile} />

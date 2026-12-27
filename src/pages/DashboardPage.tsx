@@ -1,7 +1,7 @@
 import Responsive from '../lib/Responsive'
-import Desktop from './generated/P49'
-import Mobile from './generated/P51'
-import Tablet from './generated/P50'
+import Desktop from './generated/StudentDashboardDesktopPage'
+import Mobile from './generated/StudentDashboardMobilePage'
+import Tablet from './generated/StudentDashboardTabletPage'
 
 export default function DashboardPage() {
   return <Responsive desktop={Desktop} tablet={Tablet} mobile={Mobile} />
