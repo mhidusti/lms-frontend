@@ -3,8 +3,10 @@ import { storage } from "./storage";
 
 // Mock: replace with API calls. Passwords are never stored.
 export const authService = {
-  async login(identifier: string): Promise<User> {
-    const user: User = { id: "demo", name: "پارسا", identifier, role: "student" };
+  async login(identifier: string, role: User["role"] = "student"): Promise<User> {
+    const user: User = role === "teacher"
+      ? { id: `teacher:${identifier}`, name: identifier, identifier, role }
+      : { id: "demo", name: "پارسا", identifier, role };
     storage.set("user", user);
     return user;
   },

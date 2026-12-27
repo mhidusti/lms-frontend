@@ -8,6 +8,7 @@ export default function Interactions() {
   const [msg, setMsg] = useState("");
   useEffect(() => {
     async function onClick(e: MouseEvent) {
+      if (location.pathname.startsWith("/instructor")) return;
       const btn = (e.target as HTMLElement).closest("button");
       if (!btn) return;
       const label = btn.textContent ?? "";
@@ -22,6 +23,7 @@ export default function Interactions() {
       }
     }
     function onSubmit(e: Event) {
+      if (location.pathname.startsWith("/instructor")) return;
       e.preventDefault();
       const form = e.target as HTMLFormElement;
       if (location.pathname !== "/login" && form.reportValidity()) setMsg("نسخه آزمایشی: اطلاعات به سرور ارسال نشد.");

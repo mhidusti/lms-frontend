@@ -8,7 +8,7 @@ export default function MainNavigation({ vertical = false, onNavigate }: { verti
   return (
     <nav aria-label="منوی اصلی" className={vertical ? "flex flex-col gap-1" : "flex items-center gap-gutter-lg"}>
       {navItems.map(({ label, href }) => {
-        const active = isActive(pathname, href);
+        const active = isActive(pathname ?? "", href);
         return (
           <Link key={label} href={href} onClick={onNavigate} aria-current={active ? "page" : undefined}
             className={`font-label text-label-lg transition-colors hover:text-jade-deep ${active ? "text-navy" : "text-light-on-surface-variant"} ${vertical ? "rounded-md px-3 py-3 hover:bg-pale-green" : ""}`}>
